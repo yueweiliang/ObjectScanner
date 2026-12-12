@@ -1,0 +1,56 @@
+name: Build ObjectScanner IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ObjectScanner/**'
+      - 'ObjectScanner.xcodeproj/**'
+      - '.github/workflows/build-ipa.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select recent Xcode
+        shell: bash
+        run: |
+          set -euo pipefail
+          ls /Applications | grep Xcode
+          xcodebuild -version
+          xcodebuild -showsdks
+      - name: Build for physical iOS devices
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -project ObjectScanner.xcodeproj -scheme ObjectScanner \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/ObjectScanner-build" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            DEVELOPMENT_TEAM="" PRODUCT_BUNDLE_IDENTIFIER=com.yueweiliang.ObjectScanner \
+            ARCHS=arm64 ONLY_ACTIVE_ARCH=NO build
+      - name: Package unsigned IPA
+        shell: bash
+        run: |
+          set -euo pipefail
+          APP="$RUNNER_TEMP/ObjectScanner-build/Build/Products/Release-iphoneos/ObjectScanner.app"
+          test -f "$APP/ObjectScanner"
+          file "$APP/ObjectScanner"
+          mkdir -p package/Payload
+          ditto "$APP" package/Payload/ObjectScanner.app
+          mkdir -p package/Payload/ObjectScanner.app/OpenSourceNotices
+          cp LICENSE NOTICE package/Payload/ObjectScanner.app/OpenSourceNotices/
+          (cd package && zip -qry ../ObjectScanner.ipa Payload)
+          unzip -t ObjectScanner.ipa
+          shasum -a 256 ObjectScanner.ipa > ObjectScanner.ipa.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ObjectScanner-unsigned-IPA
+          path: |
+            ObjectScanner.ipa
+            ObjectScanner.ipa.sha256
+          if-no-files-found: error
+          retention-days: 30
