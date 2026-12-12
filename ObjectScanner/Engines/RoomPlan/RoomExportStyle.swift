@@ -17,17 +17,17 @@ enum RoomExportStyle: String, CaseIterable, Identifiable, Sendable {
 
     var displayName: String {
         switch self {
-        case .parametric: String(localized: "Mimari")
-        case .mesh: String(localized: "Ham yüzey")
+        case .parametric: AppLanguage.text("Mimari")
+        case .mesh: AppLanguage.text("Ham yüzey")
         }
     }
 
     var explanation: String {
         switch self {
         case .parametric:
-            String(localized: "Duvar, kapı, pencere ve mobilya temiz kutular olarak çıkar. Dosya küçük, Blender'da düzenlemesi kolay — kat planı ve ölçü almak için doğru seçim.")
+            AppLanguage.text("Duvar, kapı, pencere ve mobilya temiz kutular olarak çıkar. Dosya küçük, Blender'da düzenlemesi kolay — kat planı ve ölçü almak için doğru seçim.")
         case .mesh:
-            String(localized: "LiDAR'ın gerçekten ölçtüğü yüzey üçgen ağı olarak çıkar. Girinti, çıkıntı ve dağınıklık korunur; dosya daha büyük ve geometri düzensiz olur.")
+            AppLanguage.text("LiDAR'ın gerçekten ölçtüğü yüzey üçgen ağı olarak çıkar. Girinti, çıkıntı ve dağınıklık korunur; dosya daha büyük ve geometri düzensiz olur.")
         }
     }
 

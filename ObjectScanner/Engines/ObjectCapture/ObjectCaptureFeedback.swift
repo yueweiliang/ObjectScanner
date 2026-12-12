@@ -9,19 +9,19 @@ extension ObjectCaptureSession.Feedback {
     var hint: String? {
         switch self {
         case .objectTooFar:
-            String(localized: "Objeye yaklaşın")
+            AppLanguage.text("Objeye yaklaşın")
         case .objectTooClose:
-            String(localized: "Biraz uzaklaşın")
+            AppLanguage.text("Biraz uzaklaşın")
         case .movingTooFast:
-            String(localized: "Daha yavaş hareket ettirin")
+            AppLanguage.text("Daha yavaş hareket ettirin")
         case .environmentTooDark:
-            String(localized: "Ortam çok karanlık — ışık ekleyin")
+            AppLanguage.text("Ortam çok karanlık — ışık ekleyin")
         case .environmentLowLight:
-            String(localized: "Işık yetersiz, detay kaybolabilir")
+            AppLanguage.text("Işık yetersiz, detay kaybolabilir")
         case .outOfFieldOfView:
-            String(localized: "Objeyi kadraja alın")
+            AppLanguage.text("Objeyi kadraja alın")
         case .objectNotFlippable:
-            String(localized: "Bu obje çevrilerek taranamaz — yörüngeye devam edin")
+            AppLanguage.text("Bu obje çevrilerek taranamaz — yörüngeye devam edin")
         case .overCapturing:
             nil
         default:
@@ -43,14 +43,14 @@ extension ObjectCaptureSession.Tracking {
         case .normal:
             nil
         case .notAvailable:
-            String(localized: "Konum takibi yok — cihazı hareket ettirip yeniden deneyin")
+            AppLanguage.text("Konum takibi yok — cihazı hareket ettirip yeniden deneyin")
         case .limited(let reason):
             switch reason {
             case .initializing: nil
-            case .relocalizing: String(localized: "Konum yeniden bulunuyor — yavaş hareket edin")
-            case .excessiveMotion: String(localized: "Çok hızlı hareket — yavaşlayın")
-            case .insufficientFeatures: String(localized: "Ortamda yeterli doku yok — dokulu bir zemin kullanın")
-            @unknown default: String(localized: "Konum takibi zayıf")
+            case .relocalizing: AppLanguage.text("Konum yeniden bulunuyor — yavaş hareket edin")
+            case .excessiveMotion: AppLanguage.text("Çok hızlı hareket — yavaşlayın")
+            case .insufficientFeatures: AppLanguage.text("Ortamda yeterli doku yok — dokulu bir zemin kullanın")
+            @unknown default: AppLanguage.text("Konum takibi zayıf")
             }
         @unknown default:
             nil

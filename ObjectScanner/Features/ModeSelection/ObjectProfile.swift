@@ -15,10 +15,10 @@ struct ObjectProfile: Equatable {
         var id: String { rawValue }
         var displayName: String {
             switch self {
-            case .tiny: String(localized: "5 cm'den küçük")
-            case .small: String(localized: "5 – 30 cm")
-            case .medium: String(localized: "30 cm – 1 m")
-            case .large: String(localized: "1 m'den büyük")
+            case .tiny: AppLanguage.text("5 cm'den küçük")
+            case .small: AppLanguage.text("5 – 30 cm")
+            case .medium: AppLanguage.text("30 cm – 1 m")
+            case .large: AppLanguage.text("1 m'den büyük")
             }
         }
     }
@@ -28,9 +28,9 @@ struct ObjectProfile: Equatable {
         var id: String { rawValue }
         var displayName: String {
             switch self {
-            case .matte: String(localized: "Mat")
-            case .satin: String(localized: "Yarı parlak")
-            case .glossy: String(localized: "Parlak / metalik")
+            case .matte: AppLanguage.text("Mat")
+            case .satin: AppLanguage.text("Yarı parlak")
+            case .glossy: AppLanguage.text("Parlak / metalik")
             }
         }
     }
@@ -40,9 +40,9 @@ struct ObjectProfile: Equatable {
         var id: String { rawValue }
         var displayName: String {
             switch self {
-            case .rich: String(localized: "Bol desen / doku")
-            case .some: String(localized: "Biraz var")
-            case .none: String(localized: "Düz tek renk")
+            case .rich: AppLanguage.text("Bol desen / doku")
+            case .some: AppLanguage.text("Biraz var")
+            case .none: AppLanguage.text("Düz tek renk")
             }
         }
     }
@@ -80,23 +80,23 @@ extension ObjectProfile {
         var tips: [String] = []
 
         if finish == .glossy {
-            warnings.append(String(localized: "Parlak ve metalik yüzeyler her iki yöntemi de zorlar: yansıma açıyla değiştiği için eşleşme kurulamaz."))
-            tips.append(String(localized: "Objeyi geçici olarak matlaştırın — talk pudrası, kuru şampuan veya mat tarama spreyi belirgin fark yaratır."))
+            warnings.append(AppLanguage.text("Parlak ve metalik yüzeyler her iki yöntemi de zorlar: yansıma açıyla değiştiği için eşleşme kurulamaz."))
+            tips.append(AppLanguage.text("Objeyi geçici olarak matlaştırın — talk pudrası, kuru şampuan veya mat tarama spreyi belirgin fark yaratır."))
         }
 
         if size == .tiny {
-            warnings.append(String(localized: "5 cm'in altındaki objeler her iki sensörün de çözünürlük sınırına girer."))
-            tips.append(String(localized: "Objeyi dokulu bir zemine koyup kadrajı sıkı tutun; çok küçük parçalar için masaüstü tarayıcı gerekir."))
+            warnings.append(AppLanguage.text("5 cm'in altındaki objeler her iki sensörün de çözünürlük sınırına girer."))
+            tips.append(AppLanguage.text("Objeyi dokulu bir zemine koyup kadrajı sıkı tutun; çok küçük parçalar için masaüstü tarayıcı gerekir."))
         }
 
         if size == .large {
-            tips.append(String(localized: "Büyük objede tek geçiş yetmez: farklı yüksekliklerde 2-3 yörünge çekin."))
+            tips.append(AppLanguage.text("Büyük objede tek geçiş yetmez: farklı yüksekliklerde 2-3 yörünge çekin."))
         }
 
         // A turntable only helps when the object is small enough to sit on one and
         // light enough to reposition — otherwise orbiting is strictly easier.
         if size == .tiny || size == .small {
-            tips.append(String(localized: "Döner tabla modu bu boyutta işe yarar: telefonu sabitleyip objeyi çevirmek daha kararlı sonuç verir. Düz, desensiz bir arka plan şart."))
+            tips.append(AppLanguage.text("Döner tabla modu bu boyutta işe yarar: telefonu sabitleyip objeyi çevirmek daha kararlı sonuç verir. Düz, desensiz bir arka plan şart."))
         }
 
         // Featureless surface → depth sensing is the right tool.
@@ -105,18 +105,18 @@ extension ObjectProfile {
                 return ModeRecommendation(
                     kind: .trueDepth,
                     strength: size == .tiny ? .qualified : .strong,
-                    rationale: String(localized: "Obje düz ve desensiz. Fotogrametri geometriyi yüzey deseninden türetir, desen yoksa mesh yumuşayıp detay kaybolur. TrueDepth aktif IR aydınlatma yaptığı için görünümden bağımsız ölçüm alır."),
+                    rationale: AppLanguage.text("Obje düz ve desensiz. Fotogrametri geometriyi yüzey deseninden türetir, desen yoksa mesh yumuşayıp detay kaybolur. TrueDepth aktif IR aydınlatma yaptığı için görünümden bağımsız ölçüm alır."),
                     warnings: warnings,
                     tips: tips
                 )
             }
 
-            warnings.append(String(localized: "Bu obje için doğru araç TrueDepth modu, ancak o mod henüz gelmedi (Faz 2)."))
-            tips.append(String(localized: "Geçici çözüm: objeye silinebilir işaretler koyun — kurşun kalem noktaları, düşük yapışkanlı bant parçaları veya üzerine desenli bir örtü. Fotogrametriye eşleşecek özellik vermek yeterli."))
+            warnings.append(AppLanguage.text("Bu obje için doğru araç TrueDepth modu, ancak o mod henüz gelmedi (Faz 2)."))
+            tips.append(AppLanguage.text("Geçici çözüm: objeye silinebilir işaretler koyun — kurşun kalem noktaları, düşük yapışkanlı bant parçaları veya üzerine desenli bir örtü. Fotogrametriye eşleşecek özellik vermek yeterli."))
             return ModeRecommendation(
                 kind: .objectCapture,
                 strength: .fallback,
-                rationale: String(localized: "Desensiz yüzeyde fotogrametri zorlanır, ama şu an mevcut olan tek mod bu."),
+                rationale: AppLanguage.text("Desensiz yüzeyde fotogrametri zorlanır, ama şu an mevcut olan tek mod bu."),
                 warnings: warnings,
                 tips: tips
             )
@@ -128,7 +128,7 @@ extension ObjectProfile {
             return ModeRecommendation(
                 kind: .objectCapture,
                 strength: .strong,
-                rationale: String(localized: "Mat ve dokulu yüzey fotogrametrinin en iyi çalıştığı durum. Bu objede geometri detayı TrueDepth'ten belirgin şekilde yüksek olur."),
+                rationale: AppLanguage.text("Mat ve dokulu yüzey fotogrametrinin en iyi çalıştığı durum. Bu objede geometri detayı TrueDepth'ten belirgin şekilde yüksek olur."),
                 warnings: warnings,
                 tips: tips
             )
@@ -137,7 +137,7 @@ extension ObjectProfile {
         return ModeRecommendation(
             kind: .objectCapture,
             strength: finish == .glossy ? .qualified : .strong,
-            rationale: String(localized: "Yüzeyde eşleşmeye yetecek kadar detay var; fotogrametri bu objede iyi sonuç verir."),
+            rationale: AppLanguage.text("Yüzeyde eşleşmeye yetecek kadar detay var; fotogrametri bu objede iyi sonuç verir."),
             warnings: warnings,
             tips: tips
         )

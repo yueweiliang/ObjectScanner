@@ -42,7 +42,7 @@ struct TrueDepthFlowView: View {
                 ProgressView(value: progress.fraction)
                     .progressViewStyle(.linear)
                     .frame(maxWidth: 240)
-                Text(progress.stage?.displayName ?? String(localized: "Nokta bulutu yazılıyor"))
+                Text(progress.stage?.displayName ?? AppLanguage.text("Nokta bulutu yazılıyor"))
                     .font(.headline)
             }
             .padding(32)

@@ -17,9 +17,9 @@ struct ReconstructionProgress: Equatable, Sendable {
         guard let estimatedRemaining, estimatedRemaining > 5 else { return nil }
         let minutes = Int(estimatedRemaining) / 60
         switch minutes {
-        case 0: return String(localized: "1 dakikadan az")
-        case 1...2: return String(localized: "yaklaşık \(minutes + 1) dakika")
-        default: return String(localized: "yaklaşık \(minutes) dakika")
+        case 0: return AppLanguage.text("1 dakikadan az")
+        case 1...2: return AppLanguage.text("yaklaşık \(minutes + 1) dakika")
+        default: return AppLanguage.text("yaklaşık \(minutes) dakika")
         }
     }
 }
@@ -40,12 +40,12 @@ enum ReconstructionStage: Int, Equatable, Sendable, CaseIterable, Identifiable {
 
     var displayName: String {
         switch self {
-        case .preProcessing: String(localized: "Görüntüler hazırlanıyor")
-        case .imageAlignment: String(localized: "Kamera pozları çözülüyor")
-        case .pointCloudGeneration: String(localized: "Nokta bulutu oluşturuluyor")
-        case .meshGeneration: String(localized: "Mesh çıkarılıyor")
-        case .textureMapping: String(localized: "Texture yerleştiriliyor")
-        case .optimization: String(localized: "Model optimize ediliyor")
+        case .preProcessing: AppLanguage.text("Görüntüler hazırlanıyor")
+        case .imageAlignment: AppLanguage.text("Kamera pozları çözülüyor")
+        case .pointCloudGeneration: AppLanguage.text("Nokta bulutu oluşturuluyor")
+        case .meshGeneration: AppLanguage.text("Mesh çıkarılıyor")
+        case .textureMapping: AppLanguage.text("Texture yerleştiriliyor")
+        case .optimization: AppLanguage.text("Model optimize ediliyor")
         }
     }
 

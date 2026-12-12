@@ -213,7 +213,7 @@ struct ScanSetupView: View {
                 }
             }
             .padding(.vertical, 6)
-            // Coloured rule keyed to how well the mode fits, so a String(localized: "geçici çözüm")
+            // Coloured rule keyed to how well the mode fits, so a AppLanguage.text("geçici çözüm")
             // reads as a caveat at a glance instead of looking like a green light.
             .overlay(alignment: .leading) {
                 Rectangle()
@@ -316,7 +316,7 @@ struct ScanSetupView: View {
                 isPresentingCapture = true
             }
         } label: {
-            Text(canStart ? String(localized: "Taramayı Başlat") : (blockedReason(for: selectedKind) ?? String(localized: "Kullanılamıyor")))
+            Text(canStart ? AppLanguage.text("Taramayı Başlat") : (blockedReason(for: selectedKind) ?? AppLanguage.text("Kullanılamıyor")))
                 .font(.headline)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 6)
@@ -328,7 +328,7 @@ struct ScanSetupView: View {
     }
 
     private func blockedReason(for kind: ScanEngineKind) -> String? {
-        guard kind.isImplemented else { return String(localized: "Henüz gelmedi") }
+        guard kind.isImplemented else { return AppLanguage.text("Henüz gelmedi") }
         switch kind {
         case .objectCapture: return ObjectCaptureEngine.availability.blockedReason
         case .turntable: return TurntableCaptureEngine.availability.blockedReason
@@ -391,9 +391,9 @@ private struct ModeRow: View {
 private extension ModeRecommendation.Strength {
     var label: String {
         switch self {
-        case .strong: "iyi uyum"
-        case .qualified: String(localized: "çekinceli")
-        case .fallback: String(localized: "geçici çözüm")
+        case .strong: AppLanguage.text("iyi uyum")
+        case .qualified: AppLanguage.text("çekinceli")
+        case .fallback: AppLanguage.text("geçici çözüm")
         }
     }
 

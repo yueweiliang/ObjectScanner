@@ -2,14 +2,15 @@ import SwiftUI
 
 @main
 struct ObjectScannerApp: App {
-    /// One store for the whole app: it owns the on-disk scan library and hands out
-    /// per-scan workspaces to whichever engine is running.
     @State private var storage = ScanStorage()
+    @AppStorage(AppLanguage.preferenceKey) private var language: AppLanguage = .system
+    @Environment(\.locale) private var systemLocale
 
     var body: some Scene {
         WindowGroup {
             RootView()
                 .environment(storage)
+                .environment(\.locale, language == .system ? systemLocale : Locale(identifier: language.rawValue))
                 .preferredColorScheme(.dark)
         }
     }

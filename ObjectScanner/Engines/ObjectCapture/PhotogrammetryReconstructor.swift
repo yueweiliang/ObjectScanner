@@ -43,7 +43,7 @@ struct PhotogrammetryReconstructor {
     ) async throws -> Output {
 
         guard PhotogrammetrySession.isSupported else {
-            throw ScanEngineError.reconstructionFailed(String(localized: "Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor."))
+            throw ScanEngineError.reconstructionFailed(AppLanguage.text("Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor."))
         }
 
         let imageURLs = ((try? FileManager.default.contentsOfDirectory(
@@ -100,7 +100,7 @@ struct PhotogrammetryReconstructor {
             // any reason, fall back to the plain folder path so the user still gets a
             // model instead of nothing.
             Self.logger.error("Maskeli çalışma başarısız, maskesiz deneniyor")
-            await onWarning(String(localized: "Maskeli işleme başarısız oldu, maskesiz tekrar denendi."))
+            await onWarning(AppLanguage.text("Maskeli işleme başarısız oldu, maskesiz tekrar denendi."))
             try? FileManager.default.removeItem(at: workspace.modelURL)
             return try await run(
                 workspace: workspace,
@@ -211,7 +211,7 @@ struct PhotogrammetryReconstructor {
         // The stream ended without `.processingComplete`. Trust the file system
         // rather than guessing.
         guard FileManager.default.fileExists(atPath: workspace.modelURL.path(percentEncoded: false)) else {
-            throw ScanEngineError.reconstructionFailed(String(localized: "Oturum model üretmeden sona erdi."))
+            throw ScanEngineError.reconstructionFailed(AppLanguage.text("Oturum model üretmeden sona erdi."))
         }
         return Output(modelURL: workspace.modelURL, poses: diagnostics)
     }

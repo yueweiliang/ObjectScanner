@@ -96,7 +96,7 @@ struct LibraryView: View {
 
     private var selectionTitle: String {
         guard isSelecting else { return "Kütüphane" }
-        return selection.isEmpty ? String(localized: "Seçin") : "\(selection.count) seçildi"
+        return selection.isEmpty ? AppLanguage.text("Seçin") : "\(selection.count) seçildi"
     }
 
     private var selectModeButton: some View {
@@ -255,7 +255,7 @@ struct ScanDetailView: View {
                 if let detail = record.detail {
                     LabeledContent("Yoğunluk", value: detail.displayName)
                 }
-                LabeledContent("Ölçek", value: record.isMetricallyScaled ? String(localized: "Gerçek boyut") : String(localized: "Ölçeksiz"))
+                LabeledContent("Ölçek", value: record.isMetricallyScaled ? AppLanguage.text("Gerçek boyut") : AppLanguage.text("Ölçeksiz"))
                 LabeledContent("Tarih", value: record.createdAt.formatted(date: .abbreviated, time: .shortened))
                 if let count = record.imageCount {
                     LabeledContent("Görüntü", value: "\(count)")

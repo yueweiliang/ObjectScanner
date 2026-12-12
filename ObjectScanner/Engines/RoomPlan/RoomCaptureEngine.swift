@@ -27,7 +27,7 @@ final class RoomCaptureEngine: ScanEngine {
 
     static var availability: EngineAvailability {
         guard RoomCaptureSession.isSupported else {
-            return .unsupportedDevice(reason: String(localized: "Oda taraması LiDAR gerektiriyor; bu cihaz desteklemiyor."))
+            return .unsupportedDevice(reason: AppLanguage.text("Oda taraması LiDAR gerektiriyor; bu cihaz desteklemiyor."))
         }
         return .available
     }
@@ -176,7 +176,7 @@ final class RoomCaptureEngine: ScanEngine {
         }
 
         guard hasStartedSession else {
-            throw ScanEngineError.sessionUnavailable(String(localized: "Kamera oturumu henüz başlamadı."))
+            throw ScanEngineError.sessionUnavailable(AppLanguage.text("Kamera oturumu henüz başlamadı."))
         }
 
         cameraWatchdog?.cancel()

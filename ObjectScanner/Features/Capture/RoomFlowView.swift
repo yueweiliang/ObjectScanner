@@ -27,7 +27,7 @@ struct RoomFlowView: View {
                 content(for: engine)
             } else if let startupError {
                 RoomMessageView(
-                    title: String(localized: "Oda taraması başlatılamadı"),
+                    title: AppLanguage.text("Oda taraması başlatılamadı"),
                     message: startupError,
                     systemImage: "exclamationmark.triangle.fill",
                     tint: .orange
@@ -75,7 +75,7 @@ struct RoomFlowView: View {
 
         case .failed(let message):
             RoomMessageView(
-                title: String(localized: "Oda taraması başarısız"),
+                title: AppLanguage.text("Oda taraması başarısız"),
                 message: message,
                 systemImage: "exclamationmark.triangle.fill",
                 tint: .orange
@@ -196,22 +196,22 @@ private struct RoomSetupGuide: View {
                 photographicOption
 
                 requirement(
-                    String(localized: "Duvarlardan 1-2 metre uzakta dolaş"),
-                    detail: String(localized: "LiDAR menzili yaklaşık 5 metre. Duvara yapışırsan yüzeyin tamamını göremez, çok uzaklaşırsan ölçüm zayıflar."),
+                    AppLanguage.text("Duvarlardan 1-2 metre uzakta dolaş"),
+                    detail: AppLanguage.text("LiDAR menzili yaklaşık 5 metre. Duvara yapışırsan yüzeyin tamamını göremez, çok uzaklaşırsan ölçüm zayıflar."),
                     systemImage: "figure.walk",
                     isCritical: true
                 )
 
                 requirement(
-                    String(localized: "Telefonu duvara doğru tut, yavaşça süpür"),
-                    detail: String(localized: "Göğüs hizasında tut ve hafifçe aşağı-yukarı çevir; taban ve tavan birleşimlerini görmesi gerekiyor. Hızlı hareket edersen 'yavaşla' uyarısı çıkar."),
+                    AppLanguage.text("Telefonu duvara doğru tut, yavaşça süpür"),
+                    detail: AppLanguage.text("Göğüs hizasında tut ve hafifçe aşağı-yukarı çevir; taban ve tavan birleşimlerini görmesi gerekiyor. Hızlı hareket edersen 'yavaşla' uyarısı çıkar."),
                     systemImage: "iphone.gen3.radiowaves.left.and.right",
                     isCritical: true
                 )
 
                 requirement(
                     "Bir turu tamamla",
-                    detail: String(localized: "Odanın çevresini kesintisiz dolaşıp başladığın yere dön. Yarım tur kalan duvarları eksik bırakır."),
+                    detail: AppLanguage.text("Odanın çevresini kesintisiz dolaşıp başladığın yere dön. Yarım tur kalan duvarları eksik bırakır."),
                     systemImage: "arrow.trianglehead.clockwise"
                 )
 
@@ -219,28 +219,28 @@ private struct RoomSetupGuide: View {
                     // Measured, not a hunch: a single 75-frame loop produced a torn
                     // shell with a hole where the floor was only ever seen edge-on.
                     requirement(
-                        String(localized: "Fotoğraflı model için iki tur at"),
-                        detail: String(localized: "Birinci turda telefonu duvarlara doğru tut. İkinci turda biraz aşağı eğ, zemini ve mobilyanın önünü gör. Tek tur yeterli kare bırakmıyor ve model yırtık çıkıyor."),
+                        AppLanguage.text("Fotoğraflı model için iki tur at"),
+                        detail: AppLanguage.text("Birinci turda telefonu duvarlara doğru tut. İkinci turda biraz aşağı eğ, zemini ve mobilyanın önünü gör. Tek tur yeterli kare bırakmıyor ve model yırtık çıkıyor."),
                         systemImage: "arrow.triangle.2.circlepath",
                         isCritical: true
                     )
                 }
 
                 requirement(
-                    String(localized: "Işıklar açık olsun"),
-                    detail: String(localized: "Duvarı LiDAR ölçer ama 'bu bir kapı' kararını kamera görüntüsü verir. Karanlıkta sınıflandırma çalışmaz."),
+                    AppLanguage.text("Işıklar açık olsun"),
+                    detail: AppLanguage.text("Duvarı LiDAR ölçer ama 'bu bir kapı' kararını kamera görüntüsü verir. Karanlıkta sınıflandırma çalışmaz."),
                     systemImage: "lightbulb"
                 )
 
                 requirement(
-                    String(localized: "Ayna ve büyük camlara dikkat"),
-                    detail: String(localized: "Yansıma LiDAR'ı yanıltır; aynanın arkasında olmayan bir oda çıkabilir. Mümkünse o duvarı biraz uzaktan geç."),
+                    AppLanguage.text("Ayna ve büyük camlara dikkat"),
+                    detail: AppLanguage.text("Yansıma LiDAR'ı yanıltır; aynanın arkasında olmayan bir oda çıkabilir. Mümkünse o duvarı biraz uzaktan geç."),
                     systemImage: "rectangle.on.rectangle.angled"
                 )
 
                 requirement(
                     "Tek seferde tek oda",
-                    detail: String(localized: "RoomPlan'in sahne boyut sınırı var. Ev taramak için odaları ayrı ayrı tarayıp modelleri birlikte kullan."),
+                    detail: AppLanguage.text("RoomPlan'in sahne boyut sınırı var. Ev taramak için odaları ayrı ayrı tarayıp modelleri birlikte kullan."),
                     systemImage: "square.split.bottomrightquarter"
                 )
 
@@ -524,9 +524,9 @@ private struct RoomOverlay: View {
     /// second loop looking down is a different job, and telling someone to keep
     /// circling the walls at that point is wrong.
     private var guidance: String {
-        guard isCapturing else { return String(localized: "Kamera başlatılıyor…") }
+        guard isCapturing else { return AppLanguage.text("Kamera başlatılıyor…") }
         guard engine.capturesPhotographicModel else {
-            return String(localized: "Duvarların çevresinde yavaşça dolaş — çizgiler oluştukça o yüzey yakalanıyor")
+            return AppLanguage.text("Duvarların çevresinde yavaşça dolaş — çizgiler oluştukça o yüzey yakalanıyor")
         }
 
         let total = RoomKeyframeCollector.sectorCount
@@ -538,7 +538,7 @@ private struct RoomOverlay: View {
         if floors < total {
             return "Duvarlar tamam. Şimdi telefonu aşağı eğip ikinci turu at — iç halkada \(total - floors) yön eksik"
         }
-        return String(localized: "Her yön çekildi. İstersen daha fazla kare topla ya da bitir.")
+        return AppLanguage.text("Her yön çekildi. İstersen daha fazla kare topla ya da bitir.")
     }
 
     private var actionBar: some View {
@@ -657,16 +657,16 @@ private struct RoomResultView: View {
     private var content: some View {
         VStack(spacing: 18) {
             modelCard(
-                title: String(localized: "Yapı modeli"),
-                caption: String(localized: "gerçek ölçülerde · renksiz"),
+                title: AppLanguage.text("Yapı modeli"),
+                caption: AppLanguage.text("gerçek ölçülerde · renksiz"),
                 record: record,
                 extra: structureCaption
             )
 
             if let photographicRecord {
                 modelCard(
-                    title: String(localized: "Fotoğraflı model"),
-                    caption: String(localized: "dokulu · ölçeksiz"),
+                    title: AppLanguage.text("Fotoğraflı model"),
+                    caption: AppLanguage.text("dokulu · ölçeksiz"),
                     record: photographicRecord,
                     extra: photographicRecord.summary
                 )

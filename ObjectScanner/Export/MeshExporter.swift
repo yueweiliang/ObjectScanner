@@ -22,10 +22,10 @@ enum MeshExportFormat: String, CaseIterable, Identifiable, Sendable {
 
     var explanation: String {
         switch self {
-        case .usdz: String(localized: "Apple ekosistemi, AR Quick Look. Kaynak format — dönüşüm yok.")
-        case .obj: String(localized: "Yaygın değişim formatı. Blender, MeshLab, ZBrush.")
-        case .ply: String(localized: "Nokta bulutu / mesh, geometri odaklı araçlar.")
-        case .stl: String(localized: "3B baskı. Sadece geometri, materyal taşımaz.")
+        case .usdz: AppLanguage.text("Apple ekosistemi, AR Quick Look. Kaynak format — dönüşüm yok.")
+        case .obj: AppLanguage.text("Yaygın değişim formatı. Blender, MeshLab, ZBrush.")
+        case .ply: AppLanguage.text("Nokta bulutu / mesh, geometri odaklı araçlar.")
+        case .stl: AppLanguage.text("3B baskı. Sadece geometri, materyal taşımaz.")
         }
     }
 
@@ -47,7 +47,7 @@ enum MeshExportError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .sourceMissing:
-            String(localized: "Model dosyası bulunamadı.")
+            AppLanguage.text("Model dosyası bulunamadı.")
         case .formatUnsupported(let format):
             "\(format.displayName) bu cihazda desteklenmiyor."
         case .conversionFailed(let detail):

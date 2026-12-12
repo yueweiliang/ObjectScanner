@@ -19,10 +19,10 @@ final class ObjectCaptureEngine: ScanEngine {
 
     static var availability: EngineAvailability {
         guard DeviceCapabilities.supportsObjectCapture else {
-            return .unsupportedDevice(reason: String(localized: "Object Capture bu cihazda desteklenmiyor. LiDAR'lı bir iPhone/iPad Pro gerekiyor."))
+            return .unsupportedDevice(reason: AppLanguage.text("Object Capture bu cihazda desteklenmiyor. LiDAR'lı bir iPhone/iPad Pro gerekiyor."))
         }
         guard DeviceCapabilities.supportsPhotogrammetry else {
-            return .unsupportedDevice(reason: String(localized: "Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor."))
+            return .unsupportedDevice(reason: AppLanguage.text("Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor."))
         }
         return .available
     }
@@ -200,11 +200,11 @@ final class ObjectCaptureEngine: ScanEngine {
         )
 
         guard retriesRemaining > 0 else {
-            detectionHint = String(localized: "Algılama başlamadı. Cihazı objeye doğrultup tekrar deneyin.")
+            detectionHint = AppLanguage.text("Algılama başlamadı. Cihazı objeye doğrultup tekrar deneyin.")
             return
         }
 
-        detectionHint = session.cameraTracking.warning ?? String(localized: "Cihazı objeye doğrultun")
+        detectionHint = session.cameraTracking.warning ?? AppLanguage.text("Cihazı objeye doğrultun")
         detectionRetry?.cancel()
         detectionRetry = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(400))
@@ -258,7 +258,7 @@ final class ObjectCaptureEngine: ScanEngine {
 
             guard pausedConfirmed else {
                 Self.logger.error("Oturum duraklatılamadı, geçiş iptal edildi")
-                self.detectionHint = String(localized: "Oturum duraklatılamadı. Bitirip modeli oluşturmayı deneyin.")
+                self.detectionHint = AppLanguage.text("Oturum duraklatılamadı. Bitirip modeli oluşturmayı deneyin.")
                 return
             }
 
@@ -387,11 +387,11 @@ final class ObjectCaptureEngine: ScanEngine {
             let needed = ByteCountFormatter.string(fromByteCount: requiredBytes, countStyle: .file)
             return "Depolama yetersiz — en az \(needed) boş alan gerekiyor."
         case .directoryNotEmpty:
-            return String(localized: "Çalışma klasörü boş değil. Uygulamayı yeniden başlatın.")
+            return AppLanguage.text("Çalışma klasörü boş değil. Uygulamayı yeniden başlatın.")
         case .sensorFailed:
-            return String(localized: "Kamera veya derinlik sensörü yanıt vermedi.")
+            return AppLanguage.text("Kamera veya derinlik sensörü yanıt vermedi.")
         case .trackingFailed:
-            return String(localized: "Konum takibi kaybedildi. Daha dokulu bir zemin ve sabit ışık deneyin.")
+            return AppLanguage.text("Konum takibi kaybedildi. Daha dokulu bir zemin ve sabit ışık deneyin.")
         case .cancelled:
             return "Tarama iptal edildi."
         @unknown default:

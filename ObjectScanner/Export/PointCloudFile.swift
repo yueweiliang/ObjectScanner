@@ -21,9 +21,9 @@ enum PointCloudFile {
 
         var errorDescription: String? {
             switch self {
-            case .empty: String(localized: "Nokta bulutu boş — kaydedilecek veri yok.")
-            case .malformedHeader: String(localized: "PLY başlığı okunamadı.")
-            case .truncated: String(localized: "PLY dosyası eksik.")
+            case .empty: AppLanguage.text("Nokta bulutu boş — kaydedilecek veri yok.")
+            case .malformedHeader: AppLanguage.text("PLY başlığı okunamadı.")
+            case .truncated: AppLanguage.text("PLY dosyası eksik.")
             }
         }
     }

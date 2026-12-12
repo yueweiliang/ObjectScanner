@@ -210,7 +210,7 @@ private struct CaptureOverlay: View {
                 instruction("Sensörler hazırlanıyor…", systemImage: "circle.dotted")
 
             case .readyToDetect:
-                instruction(String(localized: "Cihazı objeye doğrultun"), systemImage: "viewfinder")
+                instruction(AppLanguage.text("Cihazı objeye doğrultun"), systemImage: "viewfinder")
                 if let hint = engine.detectionHint {
                     Text(hint)
                         .font(.caption)
@@ -221,7 +221,7 @@ private struct CaptureOverlay: View {
                     .buttonStyle(PrimaryCapsuleStyle())
 
             case .framing:
-                instruction(String(localized: "Objeyi kutunun içine alın"), systemImage: "cube")
+                instruction(AppLanguage.text("Objeyi kutunun içine alın"), systemImage: "cube")
                 HStack(spacing: 10) {
                     Button("Kutuyu Sıfırla") { engine.resetDetection() }
                         .buttonStyle(SecondaryCapsuleStyle())
@@ -230,7 +230,7 @@ private struct CaptureOverlay: View {
                 }
 
             case .capturing where engine.canFinishCurrentPass:
-                instruction(String(localized: "Yörünge tamamlandı"), systemImage: "checkmark.circle.fill")
+                instruction(AppLanguage.text("Yörünge tamamlandı"), systemImage: "checkmark.circle.fill")
                 Text(engine.isObjectFlippable
                      ? "Alt yüzü de istiyorsanız objeyi çevirip devam edin."
                      : "Bu obje çevrilerek taranamıyor — farklı yükseklikten yeni bir yörünge çekebilirsiniz.")
@@ -269,7 +269,7 @@ private struct CaptureOverlay: View {
                 .disabled(isFinishing)
 
             case .capturing:
-                instruction(String(localized: "Objenin etrafında yavaşça dönün"), systemImage: "arrow.trianglehead.2.clockwise.rotate.90")
+                instruction(AppLanguage.text("Objenin etrafında yavaşça dönün"), systemImage: "arrow.trianglehead.2.clockwise.rotate.90")
 
             default:
                 EmptyView()
@@ -355,7 +355,7 @@ private struct ReconstructionOverlay: View {
                 .frame(width: 132, height: 132)
 
             VStack(spacing: 8) {
-                Text(progress.stage?.displayName ?? String(localized: "Model oluşturuluyor"))
+                Text(progress.stage?.displayName ?? AppLanguage.text("Model oluşturuluyor"))
                     .font(.headline)
                     .contentTransition(.opacity)
 

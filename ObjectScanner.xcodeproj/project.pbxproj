@@ -91,6 +91,7 @@
 			knownRegions = (
 				en,
 				tr,
+				"zh-Hans",
 				Base,
 			);
 			mainGroup = MAINGROUP;

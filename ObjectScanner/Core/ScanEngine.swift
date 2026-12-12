@@ -36,7 +36,7 @@ enum EngineAvailability: Equatable, Sendable {
     var blockedReason: String? {
         switch self {
         case .available: nil
-        case .notImplementedYet: String(localized: "Bu mod henüz gelmedi (Faz 2).")
+        case .notImplementedYet: AppLanguage.text("Bu mod henüz gelmedi (Faz 2).")
         case .unsupportedDevice(let reason): reason
         }
     }
@@ -80,7 +80,7 @@ enum ScanEngineError: LocalizedError {
         case .reconstructionFailed(let detail):
             "Model oluşturulamadı: \(detail)"
         case .noImagesCaptured:
-            String(localized: "Hiç görüntü yakalanmadı. Taramayı tekrar deneyin.")
+            AppLanguage.text("Hiç görüntü yakalanmadı. Taramayı tekrar deneyin.")
         case .cancelled:
             "Tarama iptal edildi."
         }

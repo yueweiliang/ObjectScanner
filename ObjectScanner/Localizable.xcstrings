@@ -9,6 +9,12 @@
             "state": "translated",
             "value": "%@ left"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剩余 %@"
+          }
         }
       }
     },
@@ -16,6 +22,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld"
@@ -31,6 +43,12 @@
             "state": "translated",
             "value": "%lld MP"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 百万像素"
+          }
         }
       }
     },
@@ -41,6 +59,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld physical lenses. If this list differs between two units of the same model, the missing lens is faulty."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个物理镜头。同型号设备若镜头列表不同，缺失的镜头可能存在故障。"
           }
         }
       }
@@ -53,6 +77,12 @@
             "state": "translated",
             "value": "%lld photos"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 张照片"
+          }
         }
       }
     },
@@ -63,6 +93,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld photos processed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已处理 %lld 张照片"
           }
         }
       }
@@ -75,6 +111,12 @@
             "state": "translated",
             "value": "%lld photos will be deleted."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将删除 %lld 张照片。"
+          }
         }
       }
     },
@@ -85,6 +127,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld images"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 张图像"
           }
         }
       }
@@ -97,6 +145,12 @@
             "state": "translated",
             "value": "%lld images processed"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已处理 %lld 张图像"
+          }
         }
       }
     },
@@ -107,6 +161,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld images will be deleted."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将删除 %lld 张图像。"
           }
         }
       }
@@ -119,6 +179,12 @@
             "state": "translated",
             "value": "%lld frames"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 帧"
+          }
         }
       }
     },
@@ -129,6 +195,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld points"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个点"
           }
         }
       }
@@ -141,6 +213,12 @@
             "state": "translated",
             "value": "%lld points will be deleted."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将删除 %lld 个点。"
+          }
         }
       }
     },
@@ -148,6 +226,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld px"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld px"
@@ -163,6 +247,12 @@
             "state": "translated",
             "value": "Delete %lld scans?"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除 %lld 个扫描记录？"
+          }
         }
       }
     },
@@ -170,6 +260,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld × %lld × %lld mm"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld × %lld × %lld mm"
@@ -185,6 +281,12 @@
             "state": "translated",
             "value": "%lld%%"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%%"
+          }
         }
       }
     },
@@ -196,6 +298,12 @@
             "state": "translated",
             "value": "Pass %lld"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %lld 轮"
+          }
         }
       }
     },
@@ -203,6 +311,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld/%lld"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld/%lld"
@@ -218,6 +332,12 @@
             "state": "translated",
             "value": "less than a minute"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不到一分钟"
+          }
         }
       }
     },
@@ -229,6 +349,12 @@
             "state": "translated",
             "value": "larger than 1 m"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大于 1 米"
+          }
         }
       }
     },
@@ -236,6 +362,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "15 cm"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "15 cm"
@@ -251,6 +383,12 @@
             "state": "translated",
             "value": "30 cm"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 cm"
+          }
         }
       }
     },
@@ -258,6 +396,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 cm – 1 m"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "30 cm – 1 m"
@@ -273,6 +417,12 @@
             "state": "translated",
             "value": "3D printing. Geometry only, no materials."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于 3D 打印。仅包含几何信息，不含材质。"
+          }
         }
       }
     },
@@ -283,6 +433,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "smaller than 5 cm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小于 5 cm"
           }
         }
       }
@@ -295,6 +451,12 @@
             "state": "translated",
             "value": "Objects under 5 cm hit the resolution limit of both sensors."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小于 5 cm 的物体已接近两种传感器的分辨率极限。"
+          }
         }
       }
     },
@@ -302,6 +464,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 – 30 cm"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "5 – 30 cm"
@@ -317,6 +485,12 @@
             "state": "translated",
             "value": "60 cm"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 cm"
+          }
         }
       }
     },
@@ -327,6 +501,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Detection did not start. Point the device at the object and try again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能开始检测。请将设备对准物体后重试。"
           }
         }
       }
@@ -339,6 +519,12 @@
             "state": "translated",
             "value": "Start Detection"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始检测"
+          }
         }
       }
     },
@@ -349,6 +535,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The underside will be missing"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型将缺少底面"
           }
         }
       }
@@ -361,6 +553,12 @@
             "state": "translated",
             "value": "If you want the underside too, flip the object and continue."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如需扫描底面，请翻转物体并继续。"
+          }
         }
       }
     },
@@ -371,6 +569,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Got It, Start"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "了解，开始扫描"
           }
         }
       }
@@ -383,6 +587,12 @@
             "state": "translated",
             "value": "Apple ecosystem, AR Quick Look. The source format — no conversion."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于 Apple 生态及 AR 快速查看。原始格式，无需转换。"
+          }
         }
       }
     },
@@ -393,6 +603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No rear main camera found. Scanning is not possible."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到后置主摄像头，无法扫描。"
           }
         }
       }
@@ -405,6 +621,12 @@
             "state": "translated",
             "value": "No rear camera found."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到后置摄像头。"
+          }
         }
       }
     },
@@ -415,6 +637,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rear camera inventory"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后置摄像头列表"
           }
         }
       }
@@ -427,6 +655,12 @@
             "state": "translated",
             "value": "Rear camera • object rotates • phone stays put"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后置摄像头 · 物体旋转 · 手机固定"
+          }
         }
       }
     },
@@ -437,6 +671,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rear camera • you orbit • guided flow"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后置摄像头 · 环绕物体 · 引导式扫描"
           }
         }
       }
@@ -449,6 +689,12 @@
             "state": "translated",
             "value": "No texture in what the rear camera sees — the pose comes from there, so turn toward something textured"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后置摄像头视野中缺少纹理，无法可靠定位。请转向有纹理的区域。"
+          }
         }
       }
     },
@@ -459,6 +705,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not write the archive."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法写入归档文件。"
           }
         }
       }
@@ -471,6 +723,12 @@
             "state": "translated",
             "value": "Watch out for mirrors and large glass"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "注意镜面和大面积玻璃"
+          }
         }
       }
     },
@@ -481,6 +739,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Info"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信息"
           }
         }
       }
@@ -493,6 +757,12 @@
             "state": "translated",
             "value": "One full turn done — change the phone's height or angle and shoot another"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已完成一圈，请改变手机高度或角度，再拍摄一圈。"
+          }
         }
       }
     },
@@ -503,6 +773,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "One turn is not enough — change the height"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅扫描一圈不够，请改变拍摄高度。"
           }
         }
       }
@@ -515,6 +791,12 @@
             "state": "translated",
             "value": "Move back a little"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请稍微远离物体"
+          }
         }
       }
     },
@@ -525,6 +807,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Some"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "少量"
           }
         }
       }
@@ -537,6 +825,12 @@
             "state": "translated",
             "value": "Move a little closer — detail improves noticeably"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请稍微靠近物体，可明显提升细节。"
+          }
         }
       }
     },
@@ -547,6 +841,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "On the first loop hold the phone toward the walls. On the second, tilt it down to see the floor and the fronts of the furniture. A single loop does not leave enough frames and the model comes out torn."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第一圈将手机对准墙壁；第二圈略微向下倾斜，拍摄地面和家具正面。仅扫描一圈会导致图像不足，模型可能出现破损。"
           }
         }
       }
@@ -559,6 +859,12 @@
             "state": "translated",
             "value": "Finish and Save"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成并保存"
+          }
         }
       }
     },
@@ -569,6 +875,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Finish and Build Model"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结束扫描并生成模型"
           }
         }
       }
@@ -581,6 +893,12 @@
             "state": "translated",
             "value": "Done"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
+          }
         }
       }
     },
@@ -591,6 +909,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rich pattern / texture"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "丰富的图案或纹理"
           }
         }
       }
@@ -603,6 +927,12 @@
             "state": "translated",
             "value": "Size"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尺寸"
+          }
         }
       }
     },
@@ -613,6 +943,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This device does not support on-device photogrammetry."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备不支持本机摄影测量重建。"
           }
         }
       }
@@ -625,6 +961,12 @@
             "state": "translated",
             "value": "This device does not support world tracking with the front camera. Without pose data the scan cannot be fused."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备不支持使用前置摄像头进行空间追踪。缺少位姿数据，无法融合扫描结果。"
+          }
         }
       }
     },
@@ -635,6 +977,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This device cannot embed depth in photos — the model will have no real-world scale."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备无法在照片中嵌入深度数据，生成的模型将没有真实尺寸比例。"
           }
         }
       }
@@ -647,6 +995,12 @@
             "state": "translated",
             "value": "This format carries no materials or textures — geometry only."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此格式不包含材质或纹理，仅保留几何信息。"
+          }
         }
       }
     },
@@ -657,6 +1011,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This mode is not available yet (Phase 2)."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此模式尚未开放（第二阶段）。"
           }
         }
       }
@@ -669,6 +1029,12 @@
             "state": "translated",
             "value": "This mode captures the room's structure: walls, doors, windows and furniture. Furniture arrives as recognised boxes — not the folds in the sofa fabric. For a detailed object model, use Photogrammetry."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此模式提取房间结构，包括墙壁、门窗和家具。家具以识别后的简化方框表示，不包含沙发织物褶皱等细节。若需详细物体模型，请使用摄影测量模式。"
+          }
         }
       }
     },
@@ -679,6 +1045,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "What does this mean?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这是什么意思？"
           }
         }
       }
@@ -691,6 +1063,12 @@
             "state": "translated",
             "value": "TrueDepth is the right tool for this object, but that mode is not available yet (Phase 2)."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TrueDepth 更适合此物体，但该模式尚未开放（第二阶段）。"
+          }
         }
       }
     },
@@ -701,6 +1079,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This object cannot be scanned flipped — keep orbiting"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此物体无法翻面扫描，请继续环绕拍摄。"
           }
         }
       }
@@ -713,6 +1097,12 @@
             "state": "translated",
             "value": "This object cannot be scanned flipped — you can shoot another orbit from a different height."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此物体无法翻面扫描，可以改变高度再拍摄一圈。"
+          }
         }
       }
     },
@@ -723,6 +1113,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "These three answers decide which sensor is right. Pattern matters most: photogrammetry derives geometry from surface detail."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这三个选项决定适合使用哪种传感器。表面纹理最为重要，因为摄影测量依赖表面细节重建几何形状。"
           }
         }
       }
@@ -735,6 +1131,12 @@
             "state": "translated",
             "value": "Blurry frame skipped — rotate more slowly"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已跳过模糊画面，请减慢旋转速度。"
+          }
         }
       }
     },
@@ -745,6 +1147,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Turn this on if the cloud comes out mirrored. Changing it resets the scan."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果点云呈镜像，请开启此选项。更改设置会重置扫描。"
           }
         }
       }
@@ -757,6 +1165,12 @@
             "state": "translated",
             "value": "Unlock Region"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解锁扫描区域"
+          }
         }
       }
     },
@@ -767,6 +1181,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "One pass is not enough on a large object: shoot 2-3 orbits at different heights."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大型物体仅扫描一轮不够，请在不同高度环绕拍摄 2–3 圈。"
           }
         }
       }
@@ -779,6 +1199,12 @@
             "state": "translated",
             "value": "Device capabilities"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设备能力"
+          }
         }
       }
     },
@@ -789,6 +1215,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "On-device (reduced)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机重建（简化）"
           }
         }
       }
@@ -801,6 +1233,12 @@
             "state": "translated",
             "value": "The on-device model is at `reduced`. Processing the same images on a Mac with `detail: .full` or `.raw` yields a substantially higher-poly mesh. Deleting the images closes that path."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机模型采用简化等级（reduced）。在 Mac 上使用 .full 或 .raw 处理相同图像，可获得明显更高的网格面数。删除图像后将无法进行此类重建。"
+          }
         }
       }
     },
@@ -811,6 +1249,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "On-device reconstruction: reduced"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机重建：简化等级"
           }
         }
       }
@@ -823,6 +1267,12 @@
             "state": "translated",
             "value": "Point the device at the object"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将设备对准物体"
+          }
         }
       }
     },
@@ -833,6 +1283,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Move more slowly"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请减慢移动速度"
           }
         }
       }
@@ -845,6 +1301,12 @@
             "state": "translated",
             "value": "Experimental. Photogrammetry derives geometry from surface detail, so it struggles on bare painted walls and does well in furnished, textured rooms. It also adds a few minutes of processing after the room model."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验性功能。摄影测量依赖表面细节重建几何形状，因此不适合纯色墙面，但适合家具丰富、纹理明显的房间。房间模型生成后还需额外处理数分钟。"
+          }
         }
       }
     },
@@ -855,6 +1317,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pattern"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表面纹理"
           }
         }
       }
@@ -867,6 +1335,12 @@
             "state": "translated",
             "value": "Photogrammetry struggles on a featureless surface, but it is the only mode available right now."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄影测量难以处理无纹理表面，但目前只有这一模式可用。"
+          }
         }
       }
     },
@@ -877,6 +1351,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hardware warning"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬件警告"
           }
         }
       }
@@ -889,6 +1369,12 @@
             "state": "translated",
             "value": "Walls, doors, windows and furniture come out as clean boxes. Small file, easy to edit in Blender — the right choice for floor plans and measurements."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "墙壁、门窗和家具以规整方框呈现。文件小，便于在 Blender 中编辑，适合户型图和尺寸测量。"
+          }
         }
       }
     },
@@ -899,6 +1385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Walk 1-2 metres away from the walls"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "与墙壁保持 1–2 米距离移动"
           }
         }
       }
@@ -911,6 +1403,12 @@
             "state": "translated",
             "value": "Walk slowly around the walls — as the lines appear, that surface is being captured"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沿墙壁缓慢移动，线条出现时表示对应表面已被捕获。"
+          }
         }
       }
     },
@@ -921,6 +1419,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LiDAR measures the wall, but the camera image is what decides \"this is a door\". Classification does not work in the dark."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiDAR 负责测量墙壁，摄像头图像负责识别门等物体。黑暗环境下无法正常分类。"
           }
         }
       }
@@ -933,6 +1437,12 @@
             "state": "translated",
             "value": "Drag to rotate, pinch to zoom."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拖动旋转，双指缩放。"
+          }
         }
       }
     },
@@ -943,6 +1453,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Turntable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "转盘扫描"
           }
         }
       }
@@ -955,6 +1471,12 @@
             "state": "translated",
             "value": "Turntable setup"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "转盘扫描设置"
+          }
         }
       }
     },
@@ -965,6 +1487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Turntable mode works at this size: fixing the phone and rotating the object gives a more stable result. A plain, featureless background is essential."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此尺寸适合转盘扫描：固定手机、旋转物体可获得更稳定的结果。必须使用纯色、无纹理的背景。"
           }
         }
       }
@@ -977,6 +1505,12 @@
             "state": "translated",
             "value": "Flat single colour"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "纯色无纹理"
+          }
         }
       }
     },
@@ -987,6 +1521,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Export"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出"
           }
         }
       }
@@ -999,6 +1539,12 @@
             "state": "translated",
             "value": "Export"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出"
+          }
         }
       }
     },
@@ -1009,6 +1555,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "When you orbit, the light stays fixed relative to the object. When you rotate the object, the shading slides across its surface and the solver cannot recognise the same point in two frames. Use diffuse light instead of a single lamp; if you can, rotate the lamp with the object."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "环绕拍摄时，光线相对物体保持不变。旋转物体时，阴影会在表面移动，导致算法无法匹配不同图像中的同一点。请使用均匀的漫射光，而非单一光源；条件允许时，可让光源随物体一起旋转。"
           }
         }
       }
@@ -1021,6 +1573,12 @@
             "state": "translated",
             "value": "Format"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "格式"
+          }
         }
       }
     },
@@ -1031,6 +1589,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Photogrammetry"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄影测量"
           }
         }
       }
@@ -1043,6 +1607,12 @@
             "state": "translated",
             "value": "Photogrammetry (on-device)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄影测量（本机）"
+          }
         }
       }
     },
@@ -1053,6 +1623,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not read the photo data."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取照片数据。"
           }
         }
       }
@@ -1065,6 +1641,12 @@
             "state": "translated",
             "value": "Could not add the photo output."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法添加照片输出。"
+          }
         }
       }
     },
@@ -1075,6 +1657,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Photographic model"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄影测量模型"
           }
         }
       }
@@ -1087,6 +1675,12 @@
             "state": "translated",
             "value": "Also build a photographic model"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同时生成摄影测量模型"
+          }
         }
       }
     },
@@ -1097,6 +1691,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Walk two loops for the photographic model"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "环绕两圈以生成摄影测量模型"
           }
         }
       }
@@ -1109,6 +1709,12 @@
             "state": "translated",
             "value": "Usually takes a few seconds. Do not send the app to the background."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通常需要几秒钟。请勿将应用切换到后台。"
+          }
         }
       }
     },
@@ -1119,6 +1725,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Real size"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真实尺寸"
           }
         }
       }
@@ -1131,6 +1743,12 @@
             "state": "translated",
             "value": "Workaround: add removable markings to the object — pencil dots, low-tack tape, or a patterned cloth over it. Giving photogrammetry features to match is enough."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解决办法：在物体表面添加可移除的标记，例如铅笔点、低黏性胶带或带图案的布料，为摄影测量提供可匹配的特征。"
+          }
         }
       }
     },
@@ -1141,6 +1759,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hide"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐藏"
           }
         }
       }
@@ -1153,6 +1777,12 @@
             "state": "translated",
             "value": "Images"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图像"
+          }
         }
       }
     },
@@ -1163,6 +1793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Preparing images"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备图像"
           }
         }
       }
@@ -1175,6 +1811,12 @@
             "state": "translated",
             "value": "Send Images to Mac (.zip)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将图像导出至 Mac（.zip）"
+          }
         }
       }
     },
@@ -1185,6 +1827,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hold it at chest height and sweep gently up and down; it needs to see where the floor and ceiling meet the walls. Move too fast and a \"slow down\" warning appears."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将手机保持在胸部高度，轻轻上下扫动，确保拍到墙壁与地面、天花板的交界处。移动过快会出现减速提示。"
           }
         }
       }
@@ -1197,6 +1845,12 @@
             "state": "translated",
             "value": "Raw surface"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始表面"
+          }
         }
       }
     },
@@ -1207,6 +1861,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The prepared file appears under the share button, top right."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生成的文件可通过右上角分享按钮获取。"
           }
         }
       }
@@ -1219,6 +1879,12 @@
             "state": "translated",
             "value": "Preparing…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备…"
+          }
         }
       }
     },
@@ -1229,6 +1895,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Not available yet"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂不可用"
           }
         }
       }
@@ -1241,6 +1913,12 @@
             "state": "translated",
             "value": "No images captured yet."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未采集图像。"
+          }
         }
       }
     },
@@ -1251,6 +1929,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No scans yet"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无扫描记录"
           }
         }
       }
@@ -1263,6 +1947,12 @@
             "state": "translated",
             "value": "Rotate ~10° per frame and pause briefly. Rotating continuously causes motion blur and breaks matching."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每帧旋转约 10° 后短暂停顿。持续旋转会产生运动模糊，影响匹配。"
+          }
         }
       }
     },
@@ -1273,6 +1963,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Every direction is covered. Collect more frames if you like, or finish."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已覆盖所有方向。可以继续采集更多图像，也可以结束扫描。"
           }
         }
       }
@@ -1285,6 +1981,12 @@
             "state": "translated",
             "value": "No photos were taken."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未拍摄照片。"
+          }
         }
       }
     },
@@ -1295,6 +1997,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No valid depth samples were collected. Stay 20–100 cm from the object."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未采集到有效深度样本。请与物体保持 20–100 cm 距离。"
           }
         }
       }
@@ -1307,6 +2015,12 @@
             "state": "translated",
             "value": "No images were captured. Try the scan again."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未采集到图像，请重新扫描。"
+          }
         }
       }
     },
@@ -1317,6 +2031,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keep the light soft and from every side — otherwise alignment drops"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请保持各方向光线柔和，否则图像对齐质量会下降。"
           }
         }
       }
@@ -1329,6 +2049,12 @@
             "state": "translated",
             "value": "Not enough light, detail may be lost"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光线不足，可能丢失细节。"
+          }
         }
       }
     },
@@ -1339,6 +2065,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keep the lights on"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请保持照明开启"
           }
         }
       }
@@ -1351,6 +2083,12 @@
             "state": "translated",
             "value": "Could not open the camera"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法打开摄像头"
+          }
         }
       }
     },
@@ -1361,6 +2099,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Starting the camera…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在启动摄像头…"
           }
         }
       }
@@ -1373,6 +2117,12 @@
             "state": "translated",
             "value": "Camera access is off"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头访问权限已关闭"
+          }
         }
       }
     },
@@ -1383,6 +2133,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Preparing the camera…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备摄像头…"
           }
         }
       }
@@ -1395,6 +2151,12 @@
             "state": "translated",
             "value": "The camera session has not started yet."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头会话尚未启动。"
+          }
         }
       }
     },
@@ -1405,6 +2167,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Solving camera poses"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在解算相机位姿"
           }
         }
       }
@@ -1417,6 +2185,12 @@
             "state": "translated",
             "value": "The camera or depth sensor did not respond."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摄像头或深度传感器未响应。"
+          }
         }
       }
     },
@@ -1427,6 +2201,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Close"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
           }
         }
       }
@@ -1439,6 +2219,12 @@
             "state": "translated",
             "value": "Could not save"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存失败"
+          }
         }
       }
     },
@@ -1449,6 +2235,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete Source Images"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除源图像"
           }
         }
       }
@@ -1461,6 +2253,12 @@
             "state": "translated",
             "value": "Source images"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "源图像"
+          }
         }
       }
     },
@@ -1471,6 +2269,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Source images are kept; you can send them to a Mac from the library for full detail."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "源图像将保留，可从模型库导出至 Mac 进行完整细节重建。"
           }
         }
       }
@@ -1483,6 +2287,12 @@
             "state": "translated",
             "value": "The source images were deleted. You will need to rescan the object for full detail."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "源图像已删除，如需完整细节重建，必须重新扫描物体。"
+          }
         }
       }
     },
@@ -1493,6 +2303,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lock failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锁定失败"
           }
         }
       }
@@ -1505,6 +2321,12 @@
             "state": "translated",
             "value": "Locking…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在锁定…"
+          }
         }
       }
     },
@@ -1515,6 +2337,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Position tracking was lost. Try a more textured surface and steady light."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "位置追踪丢失。请尝试纹理更丰富的表面和稳定光线。"
           }
         }
       }
@@ -1527,6 +2355,12 @@
             "state": "translated",
             "value": "No position tracking — move the device"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无位置追踪，请移动设备。"
+          }
         }
       }
     },
@@ -1537,6 +2371,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No position tracking — move the device and try again"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无位置追踪，请移动设备后重试。"
           }
         }
       }
@@ -1549,6 +2389,12 @@
             "state": "translated",
             "value": "Position tracking is weak"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "位置追踪较弱"
+          }
         }
       }
     },
@@ -1559,6 +2405,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Relocalising — no data is being collected meanwhile"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新定位，期间暂停采集数据。"
           }
         }
       }
@@ -1571,6 +2423,12 @@
             "state": "translated",
             "value": "Relocalising — move slowly"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新定位，请缓慢移动。"
+          }
         }
       }
     },
@@ -1581,6 +2439,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不可用"
           }
         }
       }
@@ -1593,6 +2457,12 @@
             "state": "translated",
             "value": "Reset Box"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置包围框"
+          }
         }
       }
     },
@@ -1603,6 +2473,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Library"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型库"
           }
         }
       }
@@ -1615,6 +2491,12 @@
             "state": "translated",
             "value": "You can share it as PLY from the library. Mesh conversion is not implemented yet."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可从模型库分享 PLY 文件。目前尚不支持转换为网格。"
+          }
         }
       }
     },
@@ -1625,6 +2507,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LiDAR depth device"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiDAR 深度传感器"
           }
         }
       }
@@ -1637,6 +2525,12 @@
             "state": "translated",
             "value": "LiDAR recognises walls, doors, windows and furniture separately and places them at real dimensions. A flat painted wall defeats photogrammetry; this mode works on exactly those surfaces because it takes geometry from measurement, not from pattern."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiDAR 可结合识别结果将墙壁、门窗和家具按真实尺寸呈现。纯色墙面难以使用摄影测量，此模式直接获取测量几何信息，不依赖纹理。"
+          }
         }
       }
     },
@@ -1647,6 +2541,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LiDAR reaches about 5 metres. Hug the wall and it cannot see the whole surface; go too far and the measurement weakens."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiDAR 探测距离约 5 米。离墙太近无法覆盖完整表面，太远则测量质量下降。"
           }
         }
       }
@@ -1659,6 +2559,12 @@
             "state": "translated",
             "value": "LiDAR • walk the room • walls, doors, furniture"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiDAR · 环绕房间 · 墙壁、门窗和家具"
+          }
         }
       }
     },
@@ -1669,6 +2575,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The surface LiDAR actually measured, as a triangle mesh. Recesses, protrusions and clutter are preserved; the file is larger and the geometry irregular."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以三角网格呈现 LiDAR 实际测得的表面，保留凹凸和杂物，文件较大且几何形状不规则。"
           }
         }
       }
@@ -1681,6 +2593,12 @@
             "state": "translated",
             "value": "What to do on the Mac?"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如何在 Mac 上处理？"
+          }
         }
       }
     },
@@ -1691,6 +2609,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Masked processing failed; retried without the mask."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遮罩重建失败，已尝试不使用遮罩重新处理。"
           }
         }
       }
@@ -1703,6 +2627,12 @@
             "state": "translated",
             "value": "Matte"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "哑光"
+          }
         }
       }
     },
@@ -1713,6 +2643,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A matte, textured surface is where photogrammetry works best. On this object the geometric detail will be clearly higher than TrueDepth's."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "哑光且有纹理的表面最适合摄影测量，此物体的几何细节将明显优于 TrueDepth。"
           }
         }
       }
@@ -1725,6 +2661,12 @@
             "state": "translated",
             "value": "Extracting mesh"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在提取网格"
+          }
         }
       }
     },
@@ -1735,6 +2677,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Architectural"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建筑结构"
           }
         }
       }
@@ -1747,6 +2695,12 @@
             "state": "translated",
             "value": "Furniture arrives as recognised boxes — you will not get a detailed mesh of the sofa. Use Photogrammetry for a detailed object."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "家具以简化方框呈现，不会生成沙发的详细网格。如需详细物体模型，请使用摄影测量模式。"
+          }
         }
       }
     },
@@ -1757,6 +2711,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mode"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描模式"
           }
         }
       }
@@ -1769,6 +2729,12 @@
             "state": "translated",
             "value": "Model file not found."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到模型文件。"
+          }
         }
       }
     },
@@ -1779,6 +2745,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The model comes out in real metres; you can see the room dimensions in the library."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型使用真实米制尺寸，可在模型库查看房间尺寸。"
           }
         }
       }
@@ -1791,6 +2763,12 @@
             "state": "translated",
             "value": "Could not build the model"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型生成失败"
+          }
         }
       }
     },
@@ -1801,6 +2779,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Building model"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在生成模型"
           }
         }
       }
@@ -1813,6 +2797,12 @@
             "state": "translated",
             "value": "Optimising model"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在优化模型"
+          }
         }
       }
     },
@@ -1823,6 +2813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Models and source images are permanently deleted. This cannot be undone."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型及源图像将永久删除，此操作不可撤销。"
           }
         }
       }
@@ -1835,6 +2831,12 @@
             "state": "translated",
             "value": "Points"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点数"
+          }
         }
       }
     },
@@ -1845,6 +2847,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Point cloud / mesh, for geometry-focused tools."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点云或网格，适用于几何处理工具。"
           }
         }
       }
@@ -1857,6 +2865,12 @@
             "state": "translated",
             "value": "The point cloud was saved as PLY. Mesh conversion (marching cubes) comes in a later increment."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点云已保存为 PLY。网格转换（Marching Cubes）将在后续版本提供。"
+          }
         }
       }
     },
@@ -1867,6 +2881,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The point cloud is empty — nothing to save."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点云为空，没有可保存的数据。"
           }
         }
       }
@@ -1879,6 +2899,12 @@
             "state": "translated",
             "value": "The point cloud is empty."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点云为空。"
+          }
         }
       }
     },
@@ -1889,6 +2915,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Point cloud saved"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点云已保存"
           }
         }
       }
@@ -1901,6 +2933,12 @@
             "state": "translated",
             "value": "Building point cloud"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在生成点云"
+          }
         }
       }
     },
@@ -1911,6 +2949,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Writing point cloud"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在写入点云"
           }
         }
       }
@@ -1923,6 +2967,12 @@
             "state": "translated",
             "value": "The object is flat and featureless. Photogrammetry derives geometry from surface pattern, and without pattern the mesh softens and detail is lost. TrueDepth uses active IR illumination, so it measures independently of appearance."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物体表面平坦且缺少纹理。摄影测量依赖表面纹理重建几何形状，无纹理时网格会变得平滑并丢失细节。TrueDepth 使用主动红外照明，可独立于外观进行测量。"
+          }
         }
       }
     },
@@ -1933,6 +2983,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Object Capture is not supported on this device. A LiDAR-equipped iPhone or iPad Pro is required."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备不支持 Object Capture，需要配备 LiDAR 的 iPhone 或 iPad Pro。"
           }
         }
       }
@@ -1945,6 +3001,12 @@
             "state": "translated",
             "value": "Orbit slowly around the object"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请缓慢环绕物体"
+          }
         }
       }
     },
@@ -1955,6 +3017,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Move closer to the object"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请靠近物体"
           }
         }
       }
@@ -1967,6 +3035,12 @@
             "state": "translated",
             "value": "Keep the object 20–100 cm away and scan slowly"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "与物体保持 20–100 cm 距离，缓慢扫描。"
+          }
         }
       }
     },
@@ -1977,6 +3051,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lock Object"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锁定物体"
           }
         }
       }
@@ -1989,6 +3069,12 @@
             "state": "translated",
             "value": "Rotate the object step by step"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "逐步旋转物体"
+          }
         }
       }
     },
@@ -1999,6 +3085,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Place the object on a textured surface and frame it tightly; very small parts need a desktop scanner."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将物体放在有纹理的表面，尽量紧凑取景。极小零件需要桌面式扫描仪。"
           }
         }
       }
@@ -2011,6 +3103,12 @@
             "state": "translated",
             "value": "Temporarily dull the object — talcum powder, dry shampoo or matte scanning spray makes a clear difference."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可临时降低物体反光，例如使用滑石粉、干洗喷雾或哑光扫描喷剂。"
+          }
         }
       }
     },
@@ -2021,6 +3119,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bring the object into frame"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将物体置于取景框内"
           }
         }
       }
@@ -2033,6 +3137,12 @@
             "state": "translated",
             "value": "Centre the object in the frame and lock it: the table and background are excluded, and the dimensions become the object's."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将物体置于取景框中央并锁定，以排除桌面及背景，获取物体本身的尺寸。"
+          }
         }
       }
     },
@@ -2043,6 +3153,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fit the object inside the box"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将物体置于包围框内"
           }
         }
       }
@@ -2055,6 +3171,12 @@
             "state": "translated",
             "value": "Describe the object"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "描述物体"
+          }
         }
       }
     },
@@ -2065,6 +3187,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rotate the object ~10° and shoot"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将物体旋转约 10° 后拍摄"
           }
         }
       }
@@ -2077,6 +3205,12 @@
             "state": "translated",
             "value": "Let Me Flip It"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻转物体"
+          }
         }
       }
     },
@@ -2087,6 +3221,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Room"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "房间扫描"
           }
         }
       }
@@ -2099,6 +3239,12 @@
             "state": "translated",
             "value": "The room model takes a few seconds, then the photographic model takes a few minutes. Do not send the app to the background."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "房间模型需要几秒钟，摄影测量模型还需数分钟。请勿将应用切换到后台。"
+          }
         }
       }
     },
@@ -2109,6 +3255,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not build the room model"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "房间模型生成失败"
           }
         }
       }
@@ -2121,6 +3273,12 @@
             "state": "translated",
             "value": "Building room model"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在生成房间模型"
+          }
         }
       }
     },
@@ -2131,6 +3289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Room scan"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "房间扫描"
           }
         }
       }
@@ -2143,6 +3307,12 @@
             "state": "translated",
             "value": "Room scanning (RoomPlan)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "房间扫描（RoomPlan）"
+          }
         }
       }
     },
@@ -2153,6 +3323,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Room scanning requires LiDAR, which this device does not have."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "房间扫描需要 LiDAR，此设备不支持。"
           }
         }
       }
@@ -2165,6 +3341,12 @@
             "state": "translated",
             "value": "Room scan failed"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "房间扫描失败"
+          }
         }
       }
     },
@@ -2175,6 +3357,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not start the room scan"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法开始房间扫描"
           }
         }
       }
@@ -2187,6 +3375,12 @@
             "state": "translated",
             "value": "Focus Locked"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对焦已锁定"
+          }
         }
       }
     },
@@ -2197,6 +3391,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Captures the room's structure"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提取房间结构"
           }
         }
       }
@@ -2209,6 +3409,12 @@
             "state": "translated",
             "value": "Walk the room's perimeter without stopping and return to where you started. Half a loop leaves the remaining walls incomplete."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沿房间周边连续移动，回到起点。只走半圈会导致剩余墙壁缺失。"
+          }
         }
       }
     },
@@ -2219,6 +3425,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lock Focus"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锁定对焦"
           }
         }
       }
@@ -2231,6 +3443,12 @@
             "state": "translated",
             "value": "Too dark — add light"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "环境过暗，请增加照明。"
+          }
         }
       }
     },
@@ -2241,6 +3459,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Not enough texture in the environment — use a textured surface"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "环境纹理不足，请使用有纹理的表面。"
           }
         }
       }
@@ -2253,6 +3477,12 @@
             "state": "translated",
             "value": "Auto Capture"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动拍摄"
+          }
         }
       }
     },
@@ -2263,6 +3493,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Auto capture is on — keep rotating the object slowly"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动拍摄已开启，请继续缓慢旋转物体。"
           }
         }
       }
@@ -2275,6 +3511,12 @@
             "state": "translated",
             "value": "Stop Auto"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止自动拍摄"
+          }
         }
       }
     },
@@ -2285,6 +3527,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not pause the session. Try finishing and building the model."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法暂停会话，请尝试结束扫描并生成模型。"
           }
         }
       }
@@ -2297,6 +3545,12 @@
             "state": "translated",
             "value": "The session ended without producing a model."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会话结束，未生成模型。"
+          }
         }
       }
     },
@@ -2307,6 +3561,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not read the PLY header."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取 PLY 文件头。"
           }
         }
       }
@@ -2319,6 +3579,12 @@
             "state": "translated",
             "value": "The PLY file is incomplete."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PLY 文件不完整。"
+          }
         }
       }
     },
@@ -2329,6 +3595,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Share PLY"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享 PLY"
           }
         }
       }
@@ -2341,6 +3613,12 @@
             "state": "translated",
             "value": "Glossy / metallic"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光亮或金属表面"
+          }
         }
       }
     },
@@ -2351,6 +3629,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Glossy and metallic surfaces defeat both methods: the reflection changes with angle, so no match can be established."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光亮和金属表面不利于两种方法，因为反射会随角度变化，难以建立匹配。"
           }
         }
       }
@@ -2363,6 +3647,12 @@
             "state": "translated",
             "value": "RoomPlan produces no colour at all — its output is geometry by design, which is why it looks grey. This option also collects camera frames as you walk and builds a **second model** from them: textured, true to life. Both land in the library as separate records."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RoomPlan 仅输出几何信息，不含颜色，因此模型呈灰色。开启此选项后，移动时还会采集图像，生成带纹理的**第二个模型**。两个模型将分别保存在模型库。"
+          }
         }
       }
     },
@@ -2373,6 +3663,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "RoomPlan has a scene size limit. To scan a home, scan each room separately and use the models together."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RoomPlan 存在场景尺寸限制。扫描住宅时，请逐个房间扫描，再组合使用模型。"
           }
         }
       }
@@ -2385,6 +3681,12 @@
             "state": "translated",
             "value": "Only the locked region accumulates — the table and background are excluded."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅累积锁定区域内的数据，排除桌面及背景。"
+          }
         }
       }
     },
@@ -2395,6 +3697,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Place the yellow frame over the object"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将黄色取景框对准物体"
           }
         }
       }
@@ -2407,6 +3715,12 @@
             "state": "translated",
             "value": "Starting the sensor…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在启动传感器…"
+          }
         }
       }
     },
@@ -2417,6 +3731,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Preparing sensors…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备传感器…"
           }
         }
       }
@@ -2429,6 +3749,12 @@
             "state": "translated",
             "value": "Select"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择"
+          }
         }
       }
     },
@@ -2439,6 +3765,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deselect All"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消全选"
           }
         }
       }
@@ -2451,6 +3783,12 @@
             "state": "translated",
             "value": "Select"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择"
+          }
         }
       }
     },
@@ -2461,6 +3799,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除"
           }
         }
       }
@@ -2473,6 +3817,12 @@
             "state": "translated",
             "value": "Drag to move it, pinch to resize. Only the inside of the frame is modelled — the table, paper and background are excluded entirely. Because the phone stays still, one frame applies to every shot."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拖动移动，双指调整大小。仅对框内区域建模，排除桌面、纸张和背景。由于手机固定，同一取景框适用于所有照片。"
+          }
         }
       }
     },
@@ -2483,6 +3833,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Starting tracking…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在启动追踪…"
           }
         }
       }
@@ -2495,6 +3851,12 @@
             "state": "translated",
             "value": "Tracking is weak"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追踪较弱"
+          }
         }
       }
     },
@@ -2505,6 +3867,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Full detail"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完整细节"
           }
         }
       }
@@ -2517,6 +3885,12 @@
             "state": "translated",
             "value": "OK"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确定"
+          }
         }
       }
     },
@@ -2527,6 +3901,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scan"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描"
           }
         }
       }
@@ -2539,6 +3919,12 @@
             "state": "translated",
             "value": "Make your first scan from the Scan tab."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在扫描页面开始第一次扫描。"
+          }
         }
       }
     },
@@ -2549,6 +3935,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scan failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描失败"
           }
         }
       }
@@ -2561,6 +3953,12 @@
             "state": "translated",
             "value": "Scan not found"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到扫描记录"
+          }
         }
       }
     },
@@ -2571,6 +3969,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scan ready"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描已就绪"
           }
         }
       }
@@ -2583,6 +3987,12 @@
             "state": "translated",
             "value": "Enable camera access in Settings > ObjectScanner to scan."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在设置 > ObjectScanner 中开启摄像头权限。"
+          }
         }
       }
     },
@@ -2593,6 +4003,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Start Scanning"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始扫描"
           }
         }
       }
@@ -2605,6 +4021,12 @@
             "state": "translated",
             "value": "Back to Scan"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回扫描"
+          }
         }
       }
     },
@@ -2615,6 +4037,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Start Scan"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始扫描"
           }
         }
       }
@@ -2627,6 +4055,12 @@
             "state": "translated",
             "value": "Cancel the scan"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消扫描"
+          }
         }
       }
     },
@@ -2637,6 +4071,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancel the scan?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确定取消扫描？"
           }
         }
       }
@@ -2649,6 +4089,12 @@
             "state": "translated",
             "value": "Date"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日期"
+          }
         }
       }
     },
@@ -2659,6 +4105,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "One room at a time. For a home, scan each room separately."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每次扫描一个房间。扫描住宅时请逐个房间进行。"
           }
         }
       }
@@ -2671,6 +4123,12 @@
             "state": "translated",
             "value": "You shot a single orbit. No pass can be added to this scan after finishing — if you want the underside, you have to flip it now."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅拍摄了一圈。结束后无法为本次扫描追加拍摄，如需底面，请现在翻转物体。"
+          }
         }
       }
     },
@@ -2681,6 +4139,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Frames from a single height form one ring and give no vertical parallax, which is why the top surfaces soften. When a turn is done, change the phone's height or angle and shoot another. For the underside, flip the object and repeat."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同一高度的图像仅形成单圈，缺乏垂直视差，顶部细节会变得平滑。完成一圈后，请改变手机高度或角度再拍一圈。如需底面，请翻转物体后重复拍摄。"
           }
         }
       }
@@ -2693,6 +4157,12 @@
             "state": "translated",
             "value": "Hold the phone toward the wall and sweep slowly"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将手机对准墙壁，缓慢扫动。"
+          }
         }
       }
     },
@@ -2703,6 +4173,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mapping texture"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在映射纹理"
           }
         }
       }
@@ -2715,6 +4191,12 @@
             "state": "translated",
             "value": "Use a tripod or lean it against something. Do not touch the phone while shooting."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请使用三脚架或其他支撑物固定手机。拍摄期间不要触碰手机。"
+          }
         }
       }
     },
@@ -2725,6 +4207,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "TrueDepth sensor"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TrueDepth 传感器"
           }
         }
       }
@@ -2737,6 +4225,12 @@
             "state": "translated",
             "value": "No TrueDepth sensor found."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到 TrueDepth 传感器。"
+          }
         }
       }
     },
@@ -2747,6 +4241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Select All"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全选"
           }
         }
       }
@@ -2759,6 +4259,12 @@
             "state": "translated",
             "value": "Ultra-wide camera"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "超广角摄像头"
+          }
         }
       }
     },
@@ -2769,6 +4275,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Do not send the app to the background — iOS will suspend the work."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请勿将应用切换到后台，否则 iOS 会暂停处理。"
           }
         }
       }
@@ -2781,6 +4293,12 @@
             "state": "translated",
             "value": "Do not send the app to the background."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请勿将应用切换到后台。"
+          }
         }
       }
     },
@@ -2791,6 +4309,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancel"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         }
       }
@@ -2803,6 +4327,12 @@
             "state": "translated",
             "value": "Reflections mislead LiDAR; you can end up with a room that does not exist behind the mirror. If you can, pass that wall from a distance."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反射会干扰 LiDAR，可能在镜面后生成不存在的房间。条件允许时，请稍远离镜面所在墙壁。"
+          }
         }
       }
     },
@@ -2813,6 +4343,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Structure model"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结构模型"
           }
         }
       }
@@ -2825,6 +4361,12 @@
             "state": "translated",
             "value": "Satin"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "半光泽"
+          }
         }
       }
     },
@@ -2835,6 +4377,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mirror horizontally"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水平镜像"
           }
         }
       }
@@ -2847,6 +4395,12 @@
             "state": "translated",
             "value": "Common interchange format. Blender, MeshLab, ZBrush."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通用交换格式，适用于 Blender、MeshLab、ZBrush。"
+          }
         }
       }
     },
@@ -2857,6 +4411,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Scan"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新建扫描"
           }
         }
       }
@@ -2869,6 +4429,12 @@
             "state": "translated",
             "value": "New Orbit"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新一轮环绕拍摄"
+          }
         }
       }
     },
@@ -2879,6 +4445,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reconstruction"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型重建"
           }
         }
       }
@@ -2891,6 +4463,12 @@
             "state": "translated",
             "value": "Finish Anyway"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仍然结束"
+          }
         }
       }
     },
@@ -2901,6 +4479,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Density"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密度"
           }
         }
       }
@@ -2913,6 +4497,12 @@
             "state": "translated",
             "value": "Orbit complete"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "环绕拍摄完成"
+          }
         }
       }
     },
@@ -2923,6 +4513,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Finish"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表面材质"
           }
         }
       }
@@ -2935,6 +4531,12 @@
             "state": "translated",
             "value": "There is enough surface detail to match on; photogrammetry will do well on this object."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物体表面具有足够的可匹配细节，摄影测量适合此物体。"
+          }
         }
       }
     },
@@ -2945,6 +4547,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "textured · no scale"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "带纹理 · 无真实比例"
           }
         }
       }
@@ -2957,6 +4565,12 @@
             "state": "translated",
             "value": "walls"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "墙壁"
+          }
         }
       }
     },
@@ -2967,6 +4581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "outer ring walls · inner ring floor"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外环：墙壁 · 内环：地面"
           }
         }
       }
@@ -2979,6 +4599,12 @@
             "state": "translated",
             "value": "at least %lld"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "至少 %lld"
+          }
         }
       }
     },
@@ -2989,6 +4615,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "lag %@ ms · dropped %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "延迟 %@ ms · 丢弃 %lld 帧"
           }
         }
       }
@@ -3001,6 +4633,12 @@
             "state": "translated",
             "value": "real dimensions · no colour"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "真实尺寸 · 无颜色"
+          }
         }
       }
     },
@@ -3011,6 +4649,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "workaround"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "临时解决方案"
           }
         }
       }
@@ -3023,6 +4667,12 @@
             "state": "translated",
             "value": "The iOS SDK offers only the `reduced` level for on-device photogrammetry. `medium` / `full` / `raw` exist on macOS only."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS SDK 本机摄影测量仅支持简化等级（reduced）。medium、full 和 raw 仅在 macOS 上可用。"
+          }
         }
       }
     },
@@ -3033,6 +4683,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The only level iOS supports for on-device photogrammetry. For a higher polygon count, move the source images to a Mac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这是 iOS 本机摄影测量唯一支持的等级。如需更高网格面数，请将源图像导出至 Mac。"
           }
         }
       }
@@ -3045,6 +4701,12 @@
             "state": "translated",
             "value": "object"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物体"
+          }
         }
       }
     },
@@ -3055,6 +4717,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "virtual"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "虚拟"
           }
         }
       }
@@ -3067,6 +4735,12 @@
             "state": "translated",
             "value": "about %lld minutes"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "约 %lld 分钟"
+          }
         }
       }
     },
@@ -3074,6 +4748,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "·"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "·"
@@ -3089,6 +4769,12 @@
             "state": "translated",
             "value": "· %lld blurry"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %lld 帧模糊"
+          }
         }
       }
     },
@@ -3099,6 +4785,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The working folder is not empty. Restart the app."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作目录非空，请重启应用。"
           }
         }
       }
@@ -3111,6 +4803,12 @@
             "state": "translated",
             "value": "The capture is good: the frames aligned. The quality ceiling is not the capture but the on-device `reduced` level — at room scale its ~25,000 triangles and single texture are spread over every surface. Plenty for one object, far too little for a room. The frames are kept: reprocessing with `.raw` on a Mac is the only real fix."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图像已成功对齐，质量瓶颈不是拍摄，而是本机简化等级（reduced）。房间尺度下约 25,000 个三角面和单张纹理需覆盖所有表面，对单个物体足够，但对房间远远不足。源图像已保留，可在 Mac 上使用 .raw 重新处理。"
+          }
         }
       }
     },
@@ -3121,6 +4819,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The frame solves it, but it helps when its edges are not right against the object: if you can, move the background back a little and use a single-piece backdrop rather than sheets side by side."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取景框可以隔离背景，且边缘不要过于贴近物体。条件允许时，请将背景适当后移，并使用一整块背景布而不是拼接纸张。"
           }
         }
       }
@@ -3133,6 +4837,12 @@
             "state": "translated",
             "value": "Flip + Continue"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻面并继续"
+          }
         }
       }
     },
@@ -3143,6 +4853,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Moving too fast — slow down"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移动过快，请减速。"
           }
         }
       }
@@ -3155,6 +4871,12 @@
             "state": "translated",
             "value": "Too far — move closer to the object"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "距离过远，请靠近物体。"
+          }
         }
       }
     },
@@ -3165,6 +4887,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Too close — the sensor cannot measure"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "距离过近，传感器无法测量。"
           }
         }
       }
@@ -3177,6 +4905,12 @@
             "state": "translated",
             "value": "The solver needs at least %lld photos to close the loop."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "算法至少需要 %lld 张照片才能完成闭环匹配。"
+          }
         }
       }
     },
@@ -3187,6 +4921,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Output"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输出"
           }
         }
       }
@@ -3199,6 +4939,12 @@
             "state": "translated",
             "value": "Scale"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比例"
+          }
         }
       }
     },
@@ -3209,6 +4955,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No scale"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无真实比例"
           }
         }
       }
@@ -3221,6 +4973,12 @@
             "state": "translated",
             "value": "No scale — there was no depth data"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无真实比例：缺少深度数据。"
+          }
         }
       }
     },
@@ -3231,6 +4989,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Front sensor • measures even featureless surfaces"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前置传感器 · 可测量无纹理表面"
           }
         }
       }
@@ -3243,6 +5007,12 @@
             "state": "translated",
             "value": "Recommendation"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "推荐方案"
+          }
         }
       }
     },
@@ -3253,6 +5023,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "You can override the recommendation. Modes marked **beta** work but are not dependable: results vary noticeably with the object and the environment."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以手动更改推荐模式。标记为 **beta** 的模式可使用，但稳定性有限，结果会因物体和环境而异。"
           }
         }
       }
@@ -3265,6 +5041,12 @@
             "state": "translated",
             "value": "Front↔rear calibration (for hybrid)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前后摄像头标定（融合扫描）"
+          }
         }
       }
     },
@@ -3275,6 +5057,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "qualified"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "谨慎推荐"
           }
         }
       }
@@ -3287,6 +5075,12 @@
             "state": "translated",
             "value": "recommended"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "推荐"
+          }
         }
       }
     },
@@ -3297,6 +5091,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ideal distance"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最佳距离"
           }
         }
       }
@@ -3309,6 +5109,12 @@
             "state": "translated",
             "value": "Cancel and Exit"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消并退出"
+          }
         }
       }
     },
@@ -3319,6 +5125,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Name"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名称"
           }
         }
       }
@@ -3331,6 +5143,12 @@
             "state": "translated",
             "value": "Contents"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内容"
+          }
         }
       }
     },
@@ -3342,6 +5160,12 @@
             "state": "translated",
             "value": "Operation failed"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作失败"
+          }
         }
       }
     },
@@ -3352,6 +5176,131 @@
           "stringUnit": {
             "state": "translated",
             "value": "The room scanned so far will be deleted."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已扫描的房间数据将被删除。"
+          }
+        }
+      }
+    },
+    "Ayarlar": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
+        }
+      }
+    },
+    "Dil": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语言"
+          }
+        }
+      }
+    },
+    "Sistem dili": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Follow System"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟随系统"
+          }
+        }
+      }
+    },
+    "iyi uyum": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good match"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非常适合"
+          }
+        }
+      }
+    },
+    "Dil seçimi": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language selection"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语言选择"
+          }
+        }
+      }
+    },
+    "Dil değişikliği uygulama arayüzüne uygulanır.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The selected language applies to the app interface."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所选语言将应用于软件界面。"
+          }
+        }
+      }
+    },
+    "beta": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "beta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测试版"
           }
         }
       }

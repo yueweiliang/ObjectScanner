@@ -17,7 +17,7 @@ enum SourceImageBundle {
         var errorDescription: String? {
             switch self {
             case .imagesMissing:
-                String(localized: "Kaynak görüntüler silinmiş. Tam detay için objeyi yeniden taramanız gerekiyor.")
+                AppLanguage.text("Kaynak görüntüler silinmiş. Tam detay için objeyi yeniden taramanız gerekiyor.")
             case .zipFailed(let detail):
                 "Arşiv oluşturulamadı: \(detail)"
             }
@@ -69,7 +69,7 @@ enum SourceImageBundle {
 
         if let coordinationError { throw BundleError.zipFailed(coordinationError.localizedDescription) }
         if let copyError { throw BundleError.zipFailed(copyError.localizedDescription) }
-        guard didProduce else { throw BundleError.zipFailed(String(localized: "Arşiv yazılamadı.")) }
+        guard didProduce else { throw BundleError.zipFailed(AppLanguage.text("Arşiv yazılamadı.")) }
     }
 
     /// Pasted next to the share button — the Mac side is four lines of code and

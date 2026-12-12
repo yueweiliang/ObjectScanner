@@ -23,10 +23,10 @@ final class TrueDepthEngine: ScanEngine {
 
     static var availability: EngineAvailability {
         guard ARFaceTrackingConfiguration.isSupported else {
-            return .unsupportedDevice(reason: String(localized: "TrueDepth sensörü bulunamadı."))
+            return .unsupportedDevice(reason: AppLanguage.text("TrueDepth sensörü bulunamadı."))
         }
         guard ARFaceTrackingConfiguration.supportsWorldTracking else {
-            return .unsupportedDevice(reason: String(localized: "Bu cihaz ön kamerayla dünya takibini desteklemiyor. Poz bilgisi olmadan tarama birleştirilemez."))
+            return .unsupportedDevice(reason: AppLanguage.text("Bu cihaz ön kamerayla dünya takibini desteklemiyor. Poz bilgisi olmadan tarama birleştirilemez."))
         }
         return .available
     }
@@ -122,8 +122,8 @@ final class TrueDepthEngine: ScanEngine {
         let cloud = frameQueue.sync { receiver.finalise() }
 
         guard !cloud.isEmpty else {
-            phase = .failed(message: String(localized: "Hiç geçerli derinlik örneği toplanmadı. Objeye 20–100 cm mesafede kalın."))
-            throw ScanEngineError.reconstructionFailed(String(localized: "Nokta bulutu boş."))
+            phase = .failed(message: AppLanguage.text("Hiç geçerli derinlik örneği toplanmadı. Objeye 20–100 cm mesafede kalın."))
+            throw ScanEngineError.reconstructionFailed(AppLanguage.text("Nokta bulutu boş."))
         }
 
         phase = .reconstructing(ReconstructionProgress(fraction: 0.7, stage: .optimization))
@@ -197,10 +197,10 @@ final class TrueDepthEngine: ScanEngine {
     var distanceAdvice: (text: String, isGood: Bool)? {
         guard let depth = snapshot.medianDepth else { return nil }
         switch depth {
-        case ..<0.22: return (String(localized: "Çok yakın — sensör ölçemiyor"), false)
-        case 0.22..<0.35: return (String(localized: "İdeal mesafe"), true)
-        case 0.35..<0.55: return (String(localized: "Biraz yaklaşın — detay belirgin artar"), false)
-        default: return (String(localized: "Çok uzak — objeye yaklaşın"), false)
+        case ..<0.22: return (AppLanguage.text("Çok yakın — sensör ölçemiyor"), false)
+        case 0.22..<0.35: return (AppLanguage.text("İdeal mesafe"), true)
+        case 0.35..<0.55: return (AppLanguage.text("Biraz yaklaşın — detay belirgin artar"), false)
+        default: return (AppLanguage.text("Çok uzak — objeye yaklaşın"), false)
         }
     }
 
@@ -218,21 +218,21 @@ final class TrueDepthEngine: ScanEngine {
         case .normal:
             trackingWarning = nil
         case .notAvailable:
-            trackingWarning = String(localized: "Konum takibi yok — cihazı hareket ettirin")
+            trackingWarning = AppLanguage.text("Konum takibi yok — cihazı hareket ettirin")
         case .limited(let reason):
             switch reason {
             case .initializing:
-                trackingWarning = String(localized: "Takip başlatılıyor…")
+                trackingWarning = AppLanguage.text("Takip başlatılıyor…")
             case .relocalizing:
-                trackingWarning = String(localized: "Konum yeniden bulunuyor — bu sırada veri toplanmıyor")
+                trackingWarning = AppLanguage.text("Konum yeniden bulunuyor — bu sırada veri toplanmıyor")
             case .excessiveMotion:
-                trackingWarning = String(localized: "Çok hızlı hareket — yavaşlayın")
+                trackingWarning = AppLanguage.text("Çok hızlı hareket — yavaşlayın")
             case .insufficientFeatures:
                 // Worth naming the cause: people point the back camera at a blank
                 // wall without realising that is where the pose comes from.
-                trackingWarning = String(localized: "Arka kameranın gördüğü ortamda doku yok — poz buradan geliyor, dokulu bir yöne dönün")
+                trackingWarning = AppLanguage.text("Arka kameranın gördüğü ortamda doku yok — poz buradan geliyor, dokulu bir yöne dönün")
             @unknown default:
-                trackingWarning = String(localized: "Takip zayıf")
+                trackingWarning = AppLanguage.text("Takip zayıf")
             }
         }
     }

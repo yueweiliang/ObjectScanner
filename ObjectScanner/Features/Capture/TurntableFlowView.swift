@@ -22,7 +22,7 @@ struct TurntableFlowView: View {
                 content(for: engine)
             } else if let startupError {
                 TurntableMessageView(
-                    title: String(localized: "Kamera açılamadı"),
+                    title: AppLanguage.text("Kamera açılamadı"),
                     message: startupError,
                     systemImage: "exclamationmark.triangle.fill",
                     tint: .orange
@@ -67,7 +67,7 @@ struct TurntableFlowView: View {
 
         case .failed(let message):
             TurntableMessageView(
-                title: String(localized: "Tarama başarısız"),
+                title: AppLanguage.text("Tarama başarısız"),
                 message: message,
                 systemImage: "exclamationmark.triangle.fill",
                 tint: .orange
@@ -129,27 +129,27 @@ private struct TurntableSetupGuide: View {
                 // takes the top slot instead. Overstating a requirement the app has
                 // since solved just trains people to ignore the guide.
                 requirement(
-                    String(localized: "Sarı çerçeveyi objenin üzerine yerleştir"),
-                    detail: String(localized: "Sürükleyerek taşı, iki parmakla boyutlandır. Sadece çerçevenin içi modellenir — masa, kâğıt ve arka plan tamamen dışlanır. Telefon sabit olduğu için tek çerçeve bütün kareler için geçerli."),
+                    AppLanguage.text("Sarı çerçeveyi objenin üzerine yerleştir"),
+                    detail: AppLanguage.text("Sürükleyerek taşı, iki parmakla boyutlandır. Sadece çerçevenin içi modellenir — masa, kâğıt ve arka plan tamamen dışlanır. Telefon sabit olduğu için tek çerçeve bütün kareler için geçerli."),
                     systemImage: "viewfinder.rectangular",
                     isCritical: true
                 )
 
                 requirement(
                     "Arka plan sade olursa yine iyi olur",
-                    detail: String(localized: "Çerçeve işi çözüyor ama kenarları objeye çok yakınsa yardımcı olur: mümkünse arka planı biraz geriye al, yan yana kâğıt yerine tek parça bir fon kullan."),
+                    detail: AppLanguage.text("Çerçeve işi çözüyor ama kenarları objeye çok yakınsa yardımcı olur: mümkünse arka planı biraz geriye al, yan yana kâğıt yerine tek parça bir fon kullan."),
                     systemImage: "square.dashed"
                 )
 
                 requirement(
                     "Telefon sabit dursun",
-                    detail: String(localized: "Tripod veya bir desteğe yasla. Çekim sırasında telefona dokunma."),
+                    detail: AppLanguage.text("Tripod veya bir desteğe yasla. Çekim sırasında telefona dokunma."),
                     systemImage: "iphone.gen3"
                 )
 
                 requirement(
-                    String(localized: "Objeyi adım adım döndür"),
-                    detail: String(localized: "Her karede ~10° çevir, kısa bir an bekle. Sürekli döndürmek hareket bulanıklığı yapar ve eşleşmeyi bozar."),
+                    AppLanguage.text("Objeyi adım adım döndür"),
+                    detail: AppLanguage.text("Her karede ~10° çevir, kısa bir an bekle. Sürekli döndürmek hareket bulanıklığı yapar ve eşleşmeyi bozar."),
                     systemImage: "arrow.trianglehead.clockwise"
                 )
 
@@ -160,15 +160,15 @@ private struct TurntableSetupGuide: View {
                 // across the surface, so the solver sees a different-looking patch
                 // each time and stops matching it.
                 requirement(
-                    String(localized: "Işık her yönden yumuşak olsun — yoksa hizalama düşer"),
-                    detail: String(localized: "Etrafında dönerken ışık objeye göre sabit kalır. Objeyi çevirdiğinde gölge yüzeyin üzerinde kayar ve çözücü aynı noktayı iki karede tanıyamaz. Tek lamba yerine dağınık ışık kullan; mümkünse lambayı objeyle birlikte döndür."),
+                    AppLanguage.text("Işık her yönden yumuşak olsun — yoksa hizalama düşer"),
+                    detail: AppLanguage.text("Etrafında dönerken ışık objeye göre sabit kalır. Objeyi çevirdiğinde gölge yüzeyin üzerinde kayar ve çözücü aynı noktayı iki karede tanıyamaz. Tek lamba yerine dağınık ışık kullan; mümkünse lambayı objeyle birlikte döndür."),
                     systemImage: "lightbulb.fill",
                     isCritical: true
                 )
 
                 requirement(
-                    String(localized: "Bir tur yetmez — yüksekliği değiştir"),
-                    detail: String(localized: "Tek yükseklikten çekilen kareler tek bir halka oluşturur ve dikey paralaks vermez; üst yüzeyler bu yüzden yumuşar. Bir turu bitirince telefonun yüksekliğini/açısını değiştirip bir tur daha çek. Alt yüz için objeyi ters çevirip tekrarla."),
+                    AppLanguage.text("Bir tur yetmez — yüksekliği değiştir"),
+                    detail: AppLanguage.text("Tek yükseklikten çekilen kareler tek bir halka oluşturur ve dikey paralaks vermez; üst yüzeyler bu yüzden yumuşar. Bir turu bitirince telefonun yüksekliğini/açısını değiştirip bir tur daha çek. Alt yüz için objeyi ters çevirip tekrarla."),
                     systemImage: "arrow.up.and.down",
                     isCritical: true
                 )
@@ -447,7 +447,7 @@ private struct TurntableReconstructionView: View {
             ProgressView(value: progress.fraction)
                 .progressViewStyle(.linear)
                 .frame(maxWidth: 240)
-            Text(progress.stage?.displayName ?? String(localized: "Model oluşturuluyor"))
+            Text(progress.stage?.displayName ?? AppLanguage.text("Model oluşturuluyor"))
                 .font(.headline)
             if let remaining = progress.remainingText {
                 Text("\(remaining) kaldı")

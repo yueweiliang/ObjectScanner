@@ -99,13 +99,13 @@ enum DeviceCapabilities {
     /// hardware is worse than no banner at all.
     static var blockingHardwareWarning: String? {
         if AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back) == nil {
-            return String(localized: "Arka ana kamera bulunamadı. Tarama yapılamaz.")
+            return AppLanguage.text("Arka ana kamera bulunamadı. Tarama yapılamaz.")
         }
         if !supportsObjectCapture {
-            return String(localized: "Object Capture bu cihazda desteklenmiyor. LiDAR'lı bir iPhone/iPad Pro gerekiyor.")
+            return AppLanguage.text("Object Capture bu cihazda desteklenmiyor. LiDAR'lı bir iPhone/iPad Pro gerekiyor.")
         }
         if !supportsPhotogrammetry {
-            return String(localized: "Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor.")
+            return AppLanguage.text("Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor.")
         }
         return nil
     }
@@ -128,14 +128,14 @@ enum DeviceCapabilities {
     static var summary: [(label: String, value: Bool)] {
         [
             ("Object Capture", supportsObjectCapture),
-            (String(localized: "Fotogrametri (cihaz üstü)"), supportsPhotogrammetry),
-            (String(localized: "Oda taraması (RoomPlan)"), supportsRoomCapture),
+            (AppLanguage.text("Fotogrametri (cihaz üstü)"), supportsPhotogrammetry),
+            (AppLanguage.text("Oda taraması (RoomPlan)"), supportsRoomCapture),
             ("LiDAR sahne mesh'i", supportsSceneReconstruction),
-            (String(localized: "LiDAR derinlik cihazı"), AVCaptureDevice.default(.builtInLiDARDepthCamera, for: .video, position: .back) != nil),
-            (String(localized: "Ultra geniş kamera"), AVCaptureDevice.default(.builtInUltraWideCamera, for: .video, position: .back) != nil),
+            (AppLanguage.text("LiDAR derinlik cihazı"), AVCaptureDevice.default(.builtInLiDARDepthCamera, for: .video, position: .back) != nil),
+            (AppLanguage.text("Ultra geniş kamera"), AVCaptureDevice.default(.builtInUltraWideCamera, for: .video, position: .back) != nil),
             ("Telefoto kamera", AVCaptureDevice.default(.builtInTelephotoCamera, for: .video, position: .back) != nil),
-            (String(localized: "TrueDepth sensörü"), hasTrueDepthCamera),
-            (String(localized: "Ön↔arka kalibrasyon (hibrit için)"), hasFrontToRearCalibration),
+            (AppLanguage.text("TrueDepth sensörü"), hasTrueDepthCamera),
+            (AppLanguage.text("Ön↔arka kalibrasyon (hibrit için)"), hasFrontToRearCalibration),
         ]
     }
 }

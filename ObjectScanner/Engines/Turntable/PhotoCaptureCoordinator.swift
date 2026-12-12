@@ -15,9 +15,9 @@ final class PhotoCaptureCoordinator: NSObject, @unchecked Sendable {
 
         var errorDescription: String? {
             switch self {
-            case .noCamera: String(localized: "Arka kamera bulunamadı.")
+            case .noCamera: AppLanguage.text("Arka kamera bulunamadı.")
             case .configurationFailed(let detail): "Kamera yapılandırılamadı: \(detail)"
-            case .noPhotoData: String(localized: "Fotoğraf verisi alınamadı.")
+            case .noPhotoData: AppLanguage.text("Fotoğraf verisi alınamadı.")
             }
         }
     }
@@ -101,7 +101,7 @@ final class PhotoCaptureCoordinator: NSObject, @unchecked Sendable {
 
         guard session.canAddOutput(photoOutput) else {
             session.commitConfiguration()
-            throw SetupError.configurationFailed(String(localized: "Fotoğraf çıktısı eklenemedi."))
+            throw SetupError.configurationFailed(AppLanguage.text("Fotoğraf çıktısı eklenemedi."))
         }
         session.addOutput(photoOutput)
 
@@ -288,7 +288,7 @@ final class PhotoCaptureCoordinator: NSObject, @unchecked Sendable {
                 try? FileManager.default.removeItem(at: destination)
                 shotIndex -= 1
                 Self.logger.debug("Bulanık kare atıldı: \(sharpness, privacy: .public) / \(self.bestSharpness, privacy: .public)")
-                onShotRejected(String(localized: "Bulanık kare atlandı — daha yavaş çevirin"))
+                onShotRejected(AppLanguage.text("Bulanık kare atlandı — daha yavaş çevirin"))
             } else {
                 onShotSaved(index)
             }

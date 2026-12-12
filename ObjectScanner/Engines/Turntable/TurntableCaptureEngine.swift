@@ -22,10 +22,10 @@ final class TurntableCaptureEngine: ScanEngine {
 
     static var availability: EngineAvailability {
         guard AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back) != nil else {
-            return .unsupportedDevice(reason: String(localized: "Arka kamera bulunamadı."))
+            return .unsupportedDevice(reason: AppLanguage.text("Arka kamera bulunamadı."))
         }
         guard DeviceCapabilities.supportsPhotogrammetry else {
-            return .unsupportedDevice(reason: String(localized: "Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor."))
+            return .unsupportedDevice(reason: AppLanguage.text("Bu cihaz cihaz-üstü fotogrametriyi desteklemiyor."))
         }
         return .available
     }
@@ -162,7 +162,7 @@ final class TurntableCaptureEngine: ScanEngine {
         coordinator.stop()
 
         guard shotCount > 0 else {
-            phase = .failed(message: String(localized: "Hiç fotoğraf çekilmedi."))
+            phase = .failed(message: AppLanguage.text("Hiç fotoğraf çekilmedi."))
             throw ScanEngineError.noImagesCaptured
         }
 

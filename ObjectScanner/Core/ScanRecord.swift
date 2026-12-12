@@ -87,14 +87,14 @@ enum ReconstructionDetail: String, Codable, CaseIterable, Sendable, Identifiable
 
     var displayName: String {
         switch self {
-        case .reduced: String(localized: "Cihaz üstü (reduced)")
+        case .reduced: AppLanguage.text("Cihaz üstü (reduced)")
         }
     }
 
     var explanation: String {
         switch self {
         case .reduced:
-            String(localized: "iOS cihaz üstü fotogrametride tek desteklenen seviye. Daha yüksek poligon için kaynak görüntüleri Mac'e aktarın.")
+            AppLanguage.text("iOS cihaz üstü fotogrametride tek desteklenen seviye. Daha yüksek poligon için kaynak görüntüleri Mac'e aktarın.")
         }
     }
 }

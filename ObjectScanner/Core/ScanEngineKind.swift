@@ -18,20 +18,20 @@ enum ScanEngineKind: String, Codable, CaseIterable, Sendable, Identifiable {
 
     var displayName: String {
         switch self {
-        case .objectCapture: String(localized: "Fotogrametri")
-        case .turntable: String(localized: "Döner Tabla")
+        case .objectCapture: AppLanguage.text("Fotogrametri")
+        case .turntable: AppLanguage.text("Döner Tabla")
         // A product name, identical in every language.
         case .trueDepth: "TrueDepth"
-        case .roomPlan: String(localized: "Oda")
+        case .roomPlan: AppLanguage.text("Oda")
         }
     }
 
     var tagline: String {
         switch self {
-        case .objectCapture: String(localized: "Arka kamera • sen dönersin • rehberli akış")
-        case .turntable: String(localized: "Arka kamera • obje döner • telefon sabit")
-        case .trueDepth: String(localized: "Ön sensör • desensiz yüzeylerde bile ölçüm")
-        case .roomPlan: String(localized: "LiDAR • odayı dolaş • duvar, kapı, mobilya")
+        case .objectCapture: AppLanguage.text("Arka kamera • sen dönersin • rehberli akış")
+        case .turntable: AppLanguage.text("Arka kamera • obje döner • telefon sabit")
+        case .trueDepth: AppLanguage.text("Ön sensör • desensiz yüzeylerde bile ölçüm")
+        case .roomPlan: AppLanguage.text("LiDAR • odayı dolaş • duvar, kapı, mobilya")
         }
     }
 
@@ -85,7 +85,7 @@ enum ScanEngineKind: String, Codable, CaseIterable, Sendable, Identifiable {
         var badge: String? {
             switch self {
             case .stable: nil
-            case .beta: "beta"
+            case .beta: AppLanguage.text("beta")
             }
         }
     }

@@ -150,7 +150,7 @@ struct PoseDiagnostics: Sendable {
             // and the same single texture that a game controller gets. At room scale
             // that is roughly one triangle per 20 cm² — no amount of walking fixes it.
             if solvedSamples >= (totalSamples * 4) / 5 {
-                notes.append(String(localized: "Çekim iyi: kareler hizalandı. Kalitenin düşük kalmasının sebebi çekim değil, cihaz üstü `reduced` seviyesi — oda ölçeğinde ~25.000 üçgen ve tek texture bütün yüzeye yayılıyor. Bir obje için bol, bir oda için çok az. Kareler saklandı: Mac'te `.raw` ile yeniden işlemek tek gerçek çözüm."))
+                notes.append(AppLanguage.text("Çekim iyi: kareler hizalandı. Kalitenin düşük kalmasının sebebi çekim değil, cihaz üstü `reduced` seviyesi — oda ölçeğinde ~25.000 üçgen ve tek texture bütün yüzeye yayılıyor. Bir obje için bol, bir oda için çok az. Kareler saklandı: Mac'te `.raw` ile yeniden işlemek tek gerçek çözüm."))
             }
         }
 
